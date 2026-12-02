@@ -1,0 +1,2296 @@
+{
+  "version": 1,
+  "snapshotDate": "2026-12-01",
+  "nodes": [
+    {
+      "id": "nvidia",
+      "displayName": "NVIDIA",
+      "description": "Designs accelerated computing platforms, GPUs and networking systems. Fabrication and parts of the assembly process are contracted to manufacturing partners.",
+      "sourceIds": [
+        "nv26",
+        "nv25",
+        "blackwell"
+      ],
+      "kind": "company",
+      "legalName": "NVIDIA Corporation",
+      "ticker": "NVDA",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductors",
+      "logo": "NV",
+      "website": "https://www.nvidia.com",
+      "financialPeriods": [
+        {
+          "label": "FY2026",
+          "end": "2026-01-25",
+          "currency": "USD",
+          "revenueMillions": 215938,
+          "measure": "Consolidated revenue",
+          "breakdown": [
+            {
+              "label": "Compute & Networking",
+              "amountMillions": 193479
+            },
+            {
+              "label": "Graphics",
+              "amountMillions": 22459
+            }
+          ],
+          "evidenceId": "nv26"
+        },
+        {
+          "label": "FY2025",
+          "end": "2025-01-26",
+          "currency": "USD",
+          "revenueMillions": 130497,
+          "measure": "Consolidated revenue",
+          "breakdown": [
+            {
+              "label": "Compute & Networking",
+              "amountMillions": 116193
+            },
+            {
+              "label": "Graphics",
+              "amountMillions": 14304
+            }
+          ],
+          "evidenceId": "nv25"
+        }
+      ],
+      "coverage": "Core profile"
+    },
+    {
+      "id": "apple",
+      "displayName": "Apple",
+      "description": "Designs and markets iPhone, Mac and iPad, and operates a services business. Its manufacturing footprint depends on contracted suppliers.",
+      "sourceIds": [
+        "a26",
+        "a25",
+        "amp",
+        "iphone"
+      ],
+      "kind": "company",
+      "legalName": "Apple Inc.",
+      "ticker": "AAPL",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Consumer technology",
+      "logo": "AP",
+      "website": "https://www.apple.com",
+      "financialPeriods": [
+        {
+          "label": "FY2026",
+          "end": "2026-09-26",
+          "currency": "USD",
+          "revenueMillions": 478834,
+          "measure": "Consolidated net sales",
+          "breakdown": [
+            {
+              "label": "iPhone",
+              "amountMillions": 254098
+            },
+            {
+              "label": "Services",
+              "amountMillions": 123301
+            },
+            {
+              "label": "Mac",
+              "amountMillions": 37929
+            },
+            {
+              "label": "Wearables, Home and Accessories",
+              "amountMillions": 35577
+            },
+            {
+              "label": "iPad",
+              "amountMillions": 27929
+            }
+          ],
+          "evidenceId": "a26"
+        },
+        {
+          "label": "FY2025",
+          "end": "2025-09-27",
+          "currency": "USD",
+          "revenueMillions": 416161,
+          "measure": "Consolidated net sales",
+          "breakdown": [
+            {
+              "label": "iPhone",
+              "amountMillions": 209586
+            },
+            {
+              "label": "Services",
+              "amountMillions": 109158
+            },
+            {
+              "label": "Wearables, Home and Accessories",
+              "amountMillions": 35686
+            },
+            {
+              "label": "Mac",
+              "amountMillions": 33708
+            },
+            {
+              "label": "iPad",
+              "amountMillions": 28023
+            }
+          ],
+          "evidenceId": "a25"
+        }
+      ],
+      "coverage": "Core profile"
+    },
+    {
+      "id": "tsmc",
+      "displayName": "TSMC",
+      "description": "A dedicated semiconductor foundry supplying wafer fabrication and advanced packaging. Its annual filings report anonymized customer concentration.",
+      "sourceIds": [
+        "t25",
+        "fac",
+        "blackwell",
+        "amp"
+      ],
+      "kind": "company",
+      "legalName": "Taiwan Semiconductor Manufacturing Company Limited",
+      "ticker": "TSM",
+      "exchange": "NYSE ADR",
+      "country": "Taiwan",
+      "industry": "Semiconductor foundry",
+      "logo": "TS",
+      "website": "https://www.tsmc.com",
+      "financialPeriods": [
+        {
+          "label": "FY2025",
+          "end": "2025-12-31",
+          "currency": "TWD",
+          "revenueMillions": 3809054.3,
+          "measure": "Consolidated net revenue",
+          "breakdown": [
+            {
+              "label": "Wafer",
+              "amountMillions": 3272553.5
+            },
+            {
+              "label": "Other",
+              "amountMillions": 536500.8
+            }
+          ],
+          "evidenceId": "t25"
+        },
+        {
+          "label": "FY2024",
+          "end": "2024-12-31",
+          "currency": "TWD",
+          "revenueMillions": 2894307.7,
+          "measure": "Consolidated net revenue",
+          "breakdown": [
+            {
+              "label": "Wafer",
+              "amountMillions": 2514461.3
+            },
+            {
+              "label": "Other",
+              "amountMillions": 379846.4
+            }
+          ],
+          "evidenceId": "t25"
+        }
+      ],
+      "coverage": "Core profile"
+    },
+    {
+      "id": "samsung",
+      "displayName": "Samsung",
+      "description": "Disclosed NVIDIA wafer and memory supplier. Apple announced additional semiconductor manufacturing work at Samsung’s Austin facility.",
+      "sourceIds": [
+        "nv26",
+        "amp"
+      ],
+      "kind": "company",
+      "legalName": "Samsung Electronics Co., Ltd.",
+      "ticker": "005930",
+      "exchange": "KRX",
+      "country": "South Korea",
+      "industry": "Semiconductors & electronics",
+      "logo": "SS",
+      "website": "https://www.samsung.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "skhynix",
+      "displayName": "SK hynix",
+      "description": "NVIDIA identifies SK hynix as a memory supplier. The filing does not allocate sourcing volumes or identify the use in specific B200 units.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "company",
+      "legalName": "SK hynix Inc.",
+      "ticker": "000660",
+      "exchange": "KRX",
+      "country": "South Korea",
+      "industry": "Memory semiconductors",
+      "logo": "SK",
+      "website": "https://www.skhynix.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "micron",
+      "displayName": "Micron",
+      "description": "NVIDIA identifies Micron as a memory supplier at company level.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "company",
+      "legalName": "Micron Technology, Inc.",
+      "ticker": "MU",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Memory semiconductors",
+      "logo": "MU",
+      "website": "https://www.micron.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "foxconn",
+      "displayName": "Foxconn",
+      "description": "Hon Hai is among NVIDIA’s disclosed assembly, testing and packaging contractors.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "company",
+      "legalName": "Hon Hai Precision Industry Co., Ltd.",
+      "ticker": "2317",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "industry": "Contract manufacturing",
+      "logo": "FX",
+      "website": "https://www.honhai.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "asml",
+      "displayName": "ASML",
+      "description": "Works with semiconductor manufacturers on lithography technology. The dataset documents a historical TSMC program and a disclosed 2026 development initiative.",
+      "sourceIds": [
+        "asml",
+        "asml26"
+      ],
+      "kind": "company",
+      "legalName": "ASML Holding N.V.",
+      "ticker": "ASML",
+      "exchange": "NASDAQ / Euronext Amsterdam",
+      "country": "Netherlands",
+      "industry": "Lithography systems",
+      "logo": "AS",
+      "website": "https://www.asml.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "microsoft",
+      "displayName": "Microsoft",
+      "description": "Microsoft Azure publicly documents use of NVIDIA GB200 infrastructure. The disclosed deployment does not identify a procurement channel.",
+      "sourceIds": [
+        "azure"
+      ],
+      "kind": "company",
+      "legalName": "Microsoft Corporation",
+      "ticker": "MSFT",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Cloud infrastructure",
+      "logo": "MS",
+      "website": "https://www.microsoft.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "amazon",
+      "displayName": "Amazon Web Services",
+      "description": "Amazon’s cloud business offers EC2 P6 instances powered by NVIDIA B200 accelerators.",
+      "sourceIds": [
+        "aws"
+      ],
+      "kind": "company",
+      "legalName": "Amazon.com, Inc.",
+      "ticker": "AMZN",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Cloud infrastructure",
+      "logo": "AWS",
+      "website": "https://aws.amazon.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "alphabet",
+      "displayName": "Google Cloud",
+      "description": "Alphabet’s Google Cloud business offers A4 virtual machines based on NVIDIA HGX B200.",
+      "sourceIds": [
+        "google"
+      ],
+      "kind": "company",
+      "legalName": "Alphabet Inc.",
+      "ticker": "GOOGL",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Cloud infrastructure",
+      "logo": "GC",
+      "website": "https://cloud.google.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "amd",
+      "displayName": "AMD",
+      "description": "AMD attributes Instinct MI300X device lithography to TSMC. This record does not assert a supplier relationship with NVIDIA.",
+      "sourceIds": [
+        "amd"
+      ],
+      "kind": "company",
+      "legalName": "Advanced Micro Devices, Inc.",
+      "ticker": "AMD",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductors",
+      "logo": "AMD",
+      "website": "https://www.amd.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "tesla",
+      "displayName": "Tesla",
+      "description": "NVIDIA announced the DRIVE PX 2 platform for a Tesla Autopilot generation in 2016. This snapshot records the historical announcement.",
+      "sourceIds": [
+        "tesla16"
+      ],
+      "kind": "company",
+      "legalName": "Tesla, Inc.",
+      "ticker": "TSLA",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Automotive",
+      "logo": "TL",
+      "website": "https://www.tesla.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "corning",
+      "displayName": "Corning",
+      "description": "Apple describes Corning as a longstanding manufacturing partner and announces expansion at Harrodsburg.",
+      "sourceIds": [
+        "amp"
+      ],
+      "kind": "company",
+      "legalName": "Corning Incorporated",
+      "ticker": "GLW",
+      "exchange": "NYSE",
+      "country": "United States",
+      "industry": "Specialty glass",
+      "logo": "CO",
+      "website": "https://www.corning.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "broadcom",
+      "displayName": "Broadcom",
+      "description": "Apple identifies Broadcom as a partner for U.S. cellular semiconductor component development and manufacturing.",
+      "sourceIds": [
+        "amp"
+      ],
+      "kind": "company",
+      "legalName": "Broadcom Inc.",
+      "ticker": "AVGO",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductors",
+      "logo": "BC",
+      "website": "https://www.broadcom.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "amkor",
+      "displayName": "Amkor",
+      "description": "Disclosed Apple packaging partner. Peoria program details are forward-looking as disclosed.",
+      "sourceIds": [
+        "amkor",
+        "amp"
+      ],
+      "kind": "company",
+      "legalName": "Amkor Technology, Inc.",
+      "ticker": "AMKR",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductor packaging",
+      "logo": "AM",
+      "website": "https://www.amkor.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "globalfoundries",
+      "displayName": "GlobalFoundries",
+      "description": "Apple describes an agreement for U.S. wireless and advanced power-management semiconductor manufacturing.",
+      "sourceIds": [
+        "amp"
+      ],
+      "kind": "company",
+      "legalName": "GlobalFoundries Inc.",
+      "ticker": "GFS",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductor foundry",
+      "logo": "GF",
+      "website": "https://www.gf.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "iphone16",
+      "displayName": "iPhone 16 Pro",
+      "description": "Apple’s 6.3-inch Pro handset with A18 Pro. Layers shown are functional groups.",
+      "sourceIds": [
+        "iphone"
+      ],
+      "kind": "product",
+      "manufacturerId": "apple",
+      "productName": "iPhone 16 Pro",
+      "productModel": "iPhone 16 Pro",
+      "releaseYear": 2024,
+      "componentIds": [
+        "a18",
+        "oled",
+        "camera",
+        "battery",
+        "chassis"
+      ],
+      "evidenceIds": [
+        "iphone"
+      ]
+    },
+    {
+      "id": "b200",
+      "displayName": "Blackwell B200",
+      "description": "NVIDIA’s Blackwell Tensor Core GPU as announced in March 2024.",
+      "sourceIds": [
+        "blackwell",
+        "aws"
+      ],
+      "kind": "product",
+      "manufacturerId": "nvidia",
+      "productName": "Blackwell B200",
+      "productModel": "B200 Tensor Core GPU",
+      "releaseYear": 2024,
+      "componentIds": [
+        "b200-dies",
+        "b200-link",
+        "b200-hbm"
+      ],
+      "evidenceIds": [
+        "blackwell",
+        "aws"
+      ]
+    },
+    {
+      "id": "a18",
+      "displayName": "A18 Pro",
+      "description": "Apple-designed system-on-chip. Foundry assignment for this specific model is not established by the cited launch material.",
+      "sourceIds": [
+        "iphone"
+      ],
+      "kind": "component",
+      "technology": "Apple-designed system-on-chip. Foundry assignment for this specific model is not established by the cited launch material.",
+      "supplierId": null
+    },
+    {
+      "id": "oled",
+      "displayName": "Super Retina XDR",
+      "description": "6.3-inch display with ProMotion. Panel supplier is undisclosed in this source.",
+      "sourceIds": [
+        "iphone"
+      ],
+      "kind": "component",
+      "technology": "6.3-inch display with ProMotion. Panel supplier is undisclosed in this source.",
+      "supplierId": null
+    },
+    {
+      "id": "camera",
+      "displayName": "Fusion camera",
+      "description": "48 MP Fusion camera. No sensor maker is identified by the cited source.",
+      "sourceIds": [
+        "iphone"
+      ],
+      "kind": "component",
+      "technology": "48 MP Fusion camera. No sensor maker is identified by the cited source.",
+      "supplierId": null
+    },
+    {
+      "id": "battery",
+      "displayName": "Battery module",
+      "description": "Apple reports updated battery performance. Cell vendor is undisclosed in this source.",
+      "sourceIds": [
+        "iphone"
+      ],
+      "kind": "component",
+      "technology": "Apple reports updated battery performance. Cell vendor is undisclosed in this source.",
+      "supplierId": null
+    },
+    {
+      "id": "chassis",
+      "displayName": "Titanium enclosure",
+      "description": "The model uses a titanium exterior structure. Component vendor is undisclosed in this source.",
+      "sourceIds": [
+        "iphone"
+      ],
+      "kind": "component",
+      "technology": "The model uses a titanium exterior structure. Component vendor is undisclosed in this source.",
+      "supplierId": null
+    },
+    {
+      "id": "b200-dies",
+      "displayName": "Dual GPU dies",
+      "description": "Two reticle-limit dies made using TSMC custom 4NP.",
+      "sourceIds": [
+        "blackwell"
+      ],
+      "kind": "component",
+      "technology": "Two reticle-limit dies made using TSMC custom 4NP.",
+      "supplierId": "tsmc"
+    },
+    {
+      "id": "b200-link",
+      "displayName": "Die interconnect",
+      "description": "On-package interconnect with reported 10 TB/s die-to-die bandwidth.",
+      "sourceIds": [
+        "blackwell"
+      ],
+      "kind": "component",
+      "technology": "On-package interconnect with reported 10 TB/s die-to-die bandwidth.",
+      "supplierId": null
+    },
+    {
+      "id": "b200-hbm",
+      "displayName": "High-bandwidth memory",
+      "description": "AWS documents 1,440 GB high-bandwidth GPU memory across eight B200 GPUs. The memory vendor for that fleet is undisclosed.",
+      "sourceIds": [
+        "aws"
+      ],
+      "kind": "component",
+      "technology": "AWS documents 1,440 GB high-bandwidth GPU memory across eight B200 GPUs. The memory vendor for that fleet is undisclosed.",
+      "supplierId": null
+    },
+    {
+      "id": "fab18",
+      "displayName": "TSMC Fab 18A",
+      "description": "Manufacturing · Tainan, Taiwan. The map pin uses city-level coordinates.",
+      "sourceIds": [
+        "fac"
+      ],
+      "kind": "facility",
+      "companyId": "tsmc",
+      "country": "Taiwan",
+      "city": "Tainan",
+      "facilityType": "Manufacturing",
+      "coordinates": [
+        23,
+        120.23
+      ],
+      "locationPrecision": "City-level pin",
+      "evidenceIds": [
+        "fac"
+      ]
+    },
+    {
+      "id": "arizona",
+      "displayName": "TSMC Arizona",
+      "description": "Manufacturing · Phoenix, United States. The map pin uses city-level coordinates.",
+      "sourceIds": [
+        "fac",
+        "amp"
+      ],
+      "kind": "facility",
+      "companyId": "tsmc",
+      "country": "United States",
+      "city": "Phoenix",
+      "facilityType": "Manufacturing",
+      "coordinates": [
+        33.45,
+        -112.07
+      ],
+      "locationPrecision": "City-level pin",
+      "evidenceIds": [
+        "fac",
+        "amp"
+      ]
+    },
+    {
+      "id": "jasm",
+      "displayName": "JASM Kumamoto",
+      "description": "Manufacturing · Kikuyo, Japan. The map pin uses city-level coordinates.",
+      "sourceIds": [
+        "fac"
+      ],
+      "kind": "facility",
+      "companyId": "tsmc",
+      "country": "Japan",
+      "city": "Kikuyo",
+      "facilityType": "Manufacturing",
+      "coordinates": [
+        32.86,
+        130.83
+      ],
+      "locationPrecision": "City-level pin",
+      "evidenceIds": [
+        "fac"
+      ]
+    },
+    {
+      "id": "tsmc-hq",
+      "displayName": "TSMC headquarters",
+      "description": "Headquarters · Hsinchu, Taiwan. The map pin uses city-level coordinates.",
+      "sourceIds": [
+        "fac",
+        "t25"
+      ],
+      "kind": "facility",
+      "companyId": "tsmc",
+      "country": "Taiwan",
+      "city": "Hsinchu",
+      "facilityType": "Headquarters",
+      "coordinates": [
+        24.81,
+        120.97
+      ],
+      "locationPrecision": "City-level pin",
+      "evidenceIds": [
+        "fac",
+        "t25"
+      ]
+    },
+    {
+      "id": "tsmc-rd",
+      "displayName": "TSMC Global R&D Center",
+      "description": "R&D · Hsinchu, Taiwan. The map pin uses city-level coordinates.",
+      "sourceIds": [
+        "fac"
+      ],
+      "kind": "facility",
+      "companyId": "tsmc",
+      "country": "Taiwan",
+      "city": "Hsinchu",
+      "facilityType": "R&D",
+      "coordinates": [
+        24.78,
+        121.01
+      ],
+      "locationPrecision": "City-level pin",
+      "evidenceIds": [
+        "fac"
+      ]
+    },
+    {
+      "id": "nv-hq",
+      "displayName": "NVIDIA headquarters",
+      "description": "Headquarters · Santa Clara, United States. The map pin uses city-level coordinates.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "facility",
+      "companyId": "nvidia",
+      "country": "United States",
+      "city": "Santa Clara",
+      "facilityType": "Headquarters",
+      "coordinates": [
+        37.35,
+        -121.95
+      ],
+      "locationPrecision": "City-level pin",
+      "evidenceIds": [
+        "nv26"
+      ]
+    },
+    {
+      "id": "apple-hq",
+      "displayName": "Apple headquarters",
+      "description": "Headquarters · Cupertino, United States. The map pin uses city-level coordinates.",
+      "sourceIds": [
+        "a26"
+      ],
+      "kind": "facility",
+      "companyId": "apple",
+      "country": "United States",
+      "city": "Cupertino",
+      "facilityType": "Headquarters",
+      "coordinates": [
+        37.32,
+        -122.03
+      ],
+      "locationPrecision": "City-level pin",
+      "evidenceIds": [
+        "a26"
+      ]
+    },
+    {
+      "id": "tw",
+      "displayName": "Taiwan",
+      "description": "Scope contains only documented local sites in the snapshot.",
+      "sourceIds": [
+        "fac"
+      ],
+      "kind": "region",
+      "country": "Taiwan"
+    },
+    {
+      "id": "us",
+      "displayName": "United States",
+      "description": "Scope contains only documented local sites in the snapshot.",
+      "sourceIds": [
+        "fac",
+        "nv26",
+        "a26"
+      ],
+      "kind": "region",
+      "country": "United States"
+    },
+    {
+      "id": "jp",
+      "displayName": "Japan",
+      "description": "Scope contains only documented local sites in the snapshot.",
+      "sourceIds": [
+        "fac"
+      ],
+      "kind": "region",
+      "country": "Japan"
+    },
+    {
+      "id": "cn",
+      "displayName": "China",
+      "description": "Historical H20 export licensing context from NVIDIA’s FY2026 Form 10-K.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "region",
+      "country": "China"
+    },
+    {
+      "id": "nv-a",
+      "displayName": "Direct Customer A",
+      "description": "Anonymous customer. For NVIDIA, NEXUS assigns display labels to distinguish the disclosures within each fiscal year. These labels do not identify customers across periods.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "anonymous",
+      "ownerId": "nvidia"
+    },
+    {
+      "id": "nv-b",
+      "displayName": "Direct Customer B",
+      "description": "Anonymous customer. For NVIDIA, NEXUS assigns display labels to distinguish the disclosures within each fiscal year. These labels do not identify customers across periods.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "anonymous",
+      "ownerId": "nvidia"
+    },
+    {
+      "id": "nv-top25",
+      "displayName": "FY25 Direct customer 1",
+      "description": "Anonymous customer. For NVIDIA, NEXUS assigns display labels to distinguish the disclosures within each fiscal year. These labels do not identify customers across periods.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "anonymous",
+      "ownerId": "nvidia"
+    },
+    {
+      "id": "nv-next25",
+      "displayName": "FY25 Direct customer 2",
+      "description": "Anonymous customer. For NVIDIA, NEXUS assigns display labels to distinguish the disclosures within each fiscal year. These labels do not identify customers across periods.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "anonymous",
+      "ownerId": "nvidia"
+    },
+    {
+      "id": "nv-third25",
+      "displayName": "FY25 Direct customer 3",
+      "description": "Anonymous customer. For NVIDIA, NEXUS assigns display labels to distinguish the disclosures within each fiscal year. These labels do not identify customers across periods.",
+      "sourceIds": [
+        "nv26"
+      ],
+      "kind": "anonymous",
+      "ownerId": "nvidia"
+    },
+    {
+      "id": "ts-a",
+      "displayName": "TSMC Customer A",
+      "description": "Anonymous customer. For NVIDIA, NEXUS assigns display labels to distinguish the disclosures within each fiscal year. These labels do not identify customers across periods.",
+      "sourceIds": [
+        "t25"
+      ],
+      "kind": "anonymous",
+      "ownerId": "tsmc"
+    },
+    {
+      "id": "ts-b",
+      "displayName": "TSMC Customer B",
+      "description": "Anonymous customer. For NVIDIA, NEXUS assigns display labels to distinguish the disclosures within each fiscal year. These labels do not identify customers across periods.",
+      "sourceIds": [
+        "t25"
+      ],
+      "kind": "anonymous",
+      "ownerId": "tsmc"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "tsmc-nvidia",
+      "sourceId": "tsmc",
+      "targetId": "nvidia",
+      "relationshipType": "Direct supplier",
+      "label": "Wafer fabrication",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26",
+        "blackwell"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "samsung-nvidia",
+      "sourceId": "samsung",
+      "targetId": "nvidia",
+      "relationshipType": "Direct supplier",
+      "label": "Wafers & memory",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "skh-nvidia",
+      "sourceId": "skhynix",
+      "targetId": "nvidia",
+      "relationshipType": "Direct supplier",
+      "label": "Memory supply",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "micron-nvidia",
+      "sourceId": "micron",
+      "targetId": "nvidia",
+      "relationshipType": "Direct supplier",
+      "label": "Memory supply",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "foxconn-nvidia",
+      "sourceId": "foxconn",
+      "targetId": "nvidia",
+      "relationshipType": "Manufacturing partner",
+      "label": "Assembly & testing",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "nvidia-tesla-historical",
+      "sourceId": "nvidia",
+      "targetId": "tesla",
+      "relationshipType": "Technology partner",
+      "label": "DRIVE PX 2 Autopilot announcement",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2016,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "tesla16"
+      ],
+      "verificationStatus": "Historical",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA announced this platform selection in 2016. Current dependency and exact programme end dates are undisclosed."
+    },
+    {
+      "id": "nvidia-ms",
+      "sourceId": "nvidia",
+      "targetId": "microsoft",
+      "relationshipType": "Cloud deployment",
+      "label": "Azure GB200",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "azure"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "nvidia-aws",
+      "sourceId": "nvidia",
+      "targetId": "amazon",
+      "relationshipType": "Cloud deployment",
+      "label": "EC2 B200",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "aws"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "nvidia-google",
+      "sourceId": "nvidia",
+      "targetId": "alphabet",
+      "relationshipType": "Cloud deployment",
+      "label": "Cloud A4",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "google"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "nv-a-26",
+      "sourceId": "nvidia",
+      "targetId": "nv-a",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.22,
+      "exposureDenominator": "NVIDIA consolidated total revenue",
+      "exposurePeriod": "FY2026",
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": "2026-01-25",
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "nv-b-26",
+      "sourceId": "nvidia",
+      "targetId": "nv-b",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.14,
+      "exposureDenominator": "NVIDIA consolidated total revenue",
+      "exposurePeriod": "FY2026",
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": "2026-01-25",
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "nv-top-25",
+      "sourceId": "nvidia",
+      "targetId": "nv-top25",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.12,
+      "exposureDenominator": "NVIDIA consolidated total revenue",
+      "exposurePeriod": "FY2025",
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": "2025-01-26",
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Historical",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "nv-next-25",
+      "sourceId": "nvidia",
+      "targetId": "nv-next25",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.11,
+      "exposureDenominator": "NVIDIA consolidated total revenue",
+      "exposurePeriod": "FY2025",
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": "2025-01-26",
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Historical",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "nv-third-25",
+      "sourceId": "nvidia",
+      "targetId": "nv-third25",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.11,
+      "exposureDenominator": "NVIDIA consolidated total revenue",
+      "exposurePeriod": "FY2025",
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": "2025-01-26",
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Historical",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "tsmc-apple",
+      "sourceId": "tsmc",
+      "targetId": "apple",
+      "relationshipType": "Direct supplier",
+      "label": "Chip fabrication",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "amp",
+        "amkor"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "corning-apple",
+      "sourceId": "corning",
+      "targetId": "apple",
+      "relationshipType": "Manufacturing partner",
+      "label": "Specialty glass",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "amp"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "samsung-apple",
+      "sourceId": "samsung",
+      "targetId": "apple",
+      "relationshipType": "Manufacturing partner",
+      "label": "Announced chip program",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "amp"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Apple announced work to start a new manufacturing technology at Austin. Product-level allocation and volume are undisclosed."
+    },
+    {
+      "id": "broadcom-apple",
+      "sourceId": "broadcom",
+      "targetId": "apple",
+      "relationshipType": "Technology partner",
+      "label": "Cellular components",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "amp"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "amkor-apple",
+      "sourceId": "amkor",
+      "targetId": "apple",
+      "relationshipType": "Manufacturing partner",
+      "label": "Planned packaging",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "amkor",
+        "amp"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Announced future packaging work at Peoria. The source does not establish an operating line there."
+    },
+    {
+      "id": "gf-apple",
+      "sourceId": "globalfoundries",
+      "targetId": "apple",
+      "relationshipType": "Manufacturing partner",
+      "label": "Announced power & wireless program",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "amp"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "asml-tsmc",
+      "sourceId": "asml",
+      "targetId": "tsmc",
+      "relationshipType": "Technology partner",
+      "label": "High NA EUV initiative",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "asml26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Technology dependency for a disclosed development initiative. Current production-fab dependency is unknown."
+    },
+    {
+      "id": "asml-tsmc-historic",
+      "sourceId": "asml",
+      "targetId": "tsmc",
+      "relationshipType": "Technology partner",
+      "label": "EUV co-investment",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2012,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "asml"
+      ],
+      "verificationStatus": "Historical",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "The source dates the launch to 2012 and describes a five-year contribution. Exact validity dates are not provided."
+    },
+    {
+      "id": "tsmc-amd",
+      "sourceId": "tsmc",
+      "targetId": "amd",
+      "relationshipType": "Direct supplier",
+      "label": "MI300X lithography",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2023,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "amd"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "t-a-25",
+      "sourceId": "tsmc",
+      "targetId": "ts-a",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.19,
+      "exposureDenominator": "TSMC consolidated net revenue",
+      "exposurePeriod": "FY2025",
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": "2025-12-31",
+      "evidenceIds": [
+        "t25"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "t-b-25",
+      "sourceId": "tsmc",
+      "targetId": "ts-b",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.17,
+      "exposureDenominator": "TSMC consolidated net revenue",
+      "exposurePeriod": "FY2025",
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": "2025-12-31",
+      "evidenceIds": [
+        "t25"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "t-a-24",
+      "sourceId": "tsmc",
+      "targetId": "ts-a",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.12,
+      "exposureDenominator": "TSMC consolidated net revenue",
+      "exposurePeriod": "FY2024",
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": "2024-12-31",
+      "evidenceIds": [
+        "t25"
+      ],
+      "verificationStatus": "Historical",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "t-b-24",
+      "sourceId": "tsmc",
+      "targetId": "ts-b",
+      "relationshipType": "Direct customer",
+      "label": "Direct customer",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.22,
+      "exposureDenominator": "TSMC consolidated net revenue",
+      "exposurePeriod": "FY2024",
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": "2024-12-31",
+      "evidenceIds": [
+        "t25"
+      ],
+      "verificationStatus": "Historical",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+    },
+    {
+      "id": "apple-phone",
+      "sourceId": "apple",
+      "targetId": "iphone16",
+      "relationshipType": "Product",
+      "label": "Manufacturer",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": "iphone16",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "iphone"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "nv-b200",
+      "sourceId": "nvidia",
+      "targetId": "b200",
+      "relationshipType": "Product",
+      "label": "Designer",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "blackwell"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "b200-aws",
+      "sourceId": "b200",
+      "targetId": "amazon",
+      "relationshipType": "Cloud deployment",
+      "label": "EC2 P6-B200",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "aws"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "b200-google",
+      "sourceId": "b200",
+      "targetId": "alphabet",
+      "relationshipType": "Cloud deployment",
+      "label": "Cloud A4",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "google"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "tsmc-dies",
+      "sourceId": "tsmc",
+      "targetId": "b200-dies",
+      "relationshipType": "Direct supplier",
+      "label": "Custom TSMC 4NP",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "blackwell"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "az-apple",
+      "sourceId": "arizona",
+      "targetId": "apple",
+      "relationshipType": "Direct supplier",
+      "label": "Arizona chip fabrication",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac",
+        "amp"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "a18-iphone16",
+      "sourceId": "a18",
+      "targetId": "iphone16",
+      "relationshipType": "Component",
+      "label": "A18 Pro",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "iphone16",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "iphone"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "oled-iphone16",
+      "sourceId": "oled",
+      "targetId": "iphone16",
+      "relationshipType": "Component",
+      "label": "Super Retina XDR",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "iphone16",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "iphone"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "camera-iphone16",
+      "sourceId": "camera",
+      "targetId": "iphone16",
+      "relationshipType": "Component",
+      "label": "Fusion camera",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "iphone16",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "iphone"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "battery-iphone16",
+      "sourceId": "battery",
+      "targetId": "iphone16",
+      "relationshipType": "Component",
+      "label": "Battery module",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "iphone16",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "iphone"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "chassis-iphone16",
+      "sourceId": "chassis",
+      "targetId": "iphone16",
+      "relationshipType": "Component",
+      "label": "Titanium enclosure",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "iphone16",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "iphone"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "b200-dies-b200",
+      "sourceId": "b200-dies",
+      "targetId": "b200",
+      "relationshipType": "Component",
+      "label": "Dual GPU dies",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "blackwell"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "b200-link-b200",
+      "sourceId": "b200-link",
+      "targetId": "b200",
+      "relationshipType": "Component",
+      "label": "Die interconnect",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "blackwell"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "b200-hbm-b200",
+      "sourceId": "b200-hbm",
+      "targetId": "b200",
+      "relationshipType": "Component",
+      "label": "High-bandwidth memory",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": "b200",
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "aws"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "fab18-tsmc",
+      "sourceId": "fab18",
+      "targetId": "tsmc",
+      "relationshipType": "Production facility",
+      "label": "Documented manufacturing site",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "arizona-tsmc",
+      "sourceId": "arizona",
+      "targetId": "tsmc",
+      "relationshipType": "Production facility",
+      "label": "Documented manufacturing site",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac",
+        "amp"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "jasm-tsmc",
+      "sourceId": "jasm",
+      "targetId": "tsmc",
+      "relationshipType": "Production facility",
+      "label": "Documented manufacturing site",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "fab18-region",
+      "sourceId": "tw",
+      "targetId": "fab18",
+      "relationshipType": "Geographic region",
+      "label": "Site within region",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "arizona-region",
+      "sourceId": "us",
+      "targetId": "arizona",
+      "relationshipType": "Geographic region",
+      "label": "Site within region",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac",
+        "amp"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "jasm-region",
+      "sourceId": "jp",
+      "targetId": "jasm",
+      "relationshipType": "Geographic region",
+      "label": "Site within region",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "tsmc-hq-region",
+      "sourceId": "tw",
+      "targetId": "tsmc-hq",
+      "relationshipType": "Geographic region",
+      "label": "Site within region",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac",
+        "t25"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "tsmc-rd-region",
+      "sourceId": "tw",
+      "targetId": "tsmc-rd",
+      "relationshipType": "Geographic region",
+      "label": "Site within region",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "fac"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "nv-hq-region",
+      "sourceId": "us",
+      "targetId": "nv-hq",
+      "relationshipType": "Geographic region",
+      "label": "Site within region",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "apple-hq-region",
+      "sourceId": "us",
+      "targetId": "apple-hq",
+      "relationshipType": "Geographic region",
+      "label": "Site within region",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "a26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-01",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "nv26",
+      "publisher": "NVIDIA · SEC EDGAR",
+      "documentTitle": "NVIDIA Form 10-K FY2026",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "alternateUrl": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/ar/2026-Annual-Report-Web.pdf",
+      "publicationDate": "2026-02-25",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "FY2026 ended Jan 25, 2026",
+      "supportingExcerpt": "NVIDIA identifies TSMC and Samsung as wafer foundries, SK hynix, Micron and Samsung as memory sources, and Hon Hai as a contract manufacturer. Item 7 and Note 16 disclose customer concentration and reportable segments.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "nv25",
+      "publisher": "NVIDIA · SEC EDGAR",
+      "documentTitle": "NVIDIA Form 10-K FY2025",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+      "alternateUrl": "https://s201.q4cdn.com/141608511/files/doc_financials/2025/annual/NVIDIA-2025-Annual-Report.pdf",
+      "publicationDate": "2025-02-26",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "FY2025 ended Jan 26, 2025",
+      "supportingExcerpt": "Consolidated revenue was USD 130.497 billion. Compute & Networking accounted for USD 116.193 billion and Graphics for USD 14.304 billion. See Item 7.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "a26",
+      "publisher": "Apple · SEC EDGAR",
+      "documentTitle": "Apple Form 10-K FY2026",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "alternateUrl": "https://s2.q4cdn.com/470004039/files/doc_financials/2026/_10-K-2026-As-Filed.pdf",
+      "publicationDate": "2026-11-03",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "FY2026 ended Sep 26, 2026",
+      "supportingExcerpt": "Apple reports USD 478.834 billion total net sales, including USD 254.098 billion of iPhone net sales. See the Products and Services Performance table.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "a25",
+      "publisher": "Apple · SEC EDGAR",
+      "documentTitle": "Apple Form 10-K FY2025",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "alternateUrl": "https://s2.q4cdn.com/470004039/files/doc_financials/2025/ar/_10-K-2025-As-Filed.pdf",
+      "publicationDate": "2025-10-31",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "FY2025 ended Sep 27, 2025",
+      "supportingExcerpt": "Product and Services Performance reports USD 416.161 billion total net sales for the year.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "t25",
+      "publisher": "TSMC · SEC EDGAR",
+      "documentTitle": "TSMC Form 20-F FY2025",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+      "alternateUrl": "https://investor.tsmc.com/sites/ir/sec-filings/2025_20F%20Report.pdf",
+      "publicationDate": "2026-04-16",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "Calendar FY2025 with FY2024 comparatives",
+      "supportingExcerpt": "Note 41 identifies Customer A and Customer B at 19% and 17% of 2025 net revenue. Note 22 reports wafer and other revenue. The prior-year comparatives are 12% and 22%. The filing gives no legal customer identities.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "fac",
+      "publisher": "TSMC",
+      "documentTitle": "TSMC Fabs and facilities",
+      "sourceUrl": "https://www.tsmc.com/english/aboutTSMC/TSMC_Fabs",
+      "alternateUrl": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20Annual%20Report_E.pdf#page=2",
+      "publicationDate": null,
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "Official directory, publication date unavailable",
+      "supportingExcerpt": "The directory identifies Fab 18A in Tainan, headquarters and R&D sites in Hsinchu, an Arizona site in Phoenix and JASM in Kikuyo.",
+      "evidenceType": "official reference"
+    },
+    {
+      "id": "blackwell",
+      "publisher": "NVIDIA",
+      "documentTitle": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing",
+      "publicationDate": "2024-03-18",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "Blackwell launch announcement",
+      "supportingExcerpt": "Blackwell GPUs use a custom TSMC 4NP process and two large GPU dies joined by a 10 TB/s interconnect. The release identifies B200 and the GB200 platform.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "iphone",
+      "publisher": "Apple",
+      "documentTitle": "Apple debuts iPhone 16 Pro and iPhone 16 Pro Max",
+      "sourceUrl": "https://www.apple.com/newsroom/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/",
+      "publicationDate": "2024-09-09",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "iPhone 16 Pro launch",
+      "supportingExcerpt": "The model includes an A18 Pro processor, Super Retina XDR display, 48 MP Fusion camera, titanium design and updated battery.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "amp",
+      "publisher": "Apple",
+      "documentTitle": "American Manufacturing Program announcement",
+      "sourceUrl": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/",
+      "publicationDate": "2025-08-06",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "August 2025 disclosure and announced future programs",
+      "supportingExcerpt": "Apple names TSMC Arizona as a chip producer and describes work with Corning, Samsung, Broadcom, GlobalFoundries and Amkor. Several expansions were plans at publication.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "amkor",
+      "publisher": "Apple",
+      "documentTitle": "Apple announces expanded partnership with Amkor for silicon packaging",
+      "sourceUrl": "https://www.apple.com/newsroom/2023/11/apple-announces-expanded-partnership-with-amkor-for-silicon-packaging/",
+      "publicationDate": "2023-11-30",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "Announced future Peoria packaging program",
+      "supportingExcerpt": "Apple expects Amkor to package Apple silicon from TSMC Arizona and says it will be the planned Amkor facility’s first and largest customer.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "aws",
+      "publisher": "Amazon Web Services",
+      "documentTitle": "Amazon EC2 P6-B200 instances now generally available",
+      "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-ec2-p6-b200-instances-nvidia-b200-gpus/",
+      "publicationDate": "2025-05-15",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "P6-B200 general availability",
+      "supportingExcerpt": "AWS offers P6-B200 instances accelerated by B200 GPUs and lists eight Blackwell GPUs per instance. Procurement channel and revenue share are undisclosed.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "google",
+      "publisher": "Google Cloud",
+      "documentTitle": "Google Cloud at GTC: A4 VMs now generally available",
+      "sourceUrl": "https://cloud.google.com/blog/products/compute/google-cloud-goes-to-nvidia-gtc",
+      "publicationDate": "2025-03-18",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "A4 general availability",
+      "supportingExcerpt": "Google Cloud’s A4 VMs use NVIDIA HGX B200. The release discusses GB200 NVL72 for the A4X series.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "azure",
+      "publisher": "Microsoft",
+      "documentTitle": "Inside the world’s most powerful AI datacenter",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2025/09/18/inside-the-worlds-most-powerful-ai-datacenter/",
+      "publicationDate": "2025-09-18",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "September 2025 deployment",
+      "supportingExcerpt": "Microsoft describes the operational deployment of NVIDIA GB200 server, rack and data-center clusters in Azure.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "asml",
+      "publisher": "ASML",
+      "documentTitle": "Making EUV: from lab to fab",
+      "sourceUrl": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab",
+      "publicationDate": null,
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "Historical 2012–2017 co-investment",
+      "supportingExcerpt": "ASML names TSMC, Samsung and Intel in the 2012 EUV co-investment program. ASML describes the original five-year commitment.",
+      "evidenceType": "official reference"
+    },
+    {
+      "id": "asml26",
+      "publisher": "ASML",
+      "documentTitle": "ASML and TSMC announce High NA EUV photomask initiative",
+      "sourceUrl": "https://www.investor.asml.com/news-releases/news-release-details/asml-and-tsmc-announce-initiative-pioneer-industry-transition-large-format-photomasks-high-na-euv",
+      "alternateUrl": "https://pr.tsmc.com/english/news/3338",
+      "publicationDate": "2026-09-08",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "September 2026 announced collaboration",
+      "supportingExcerpt": "ASML and TSMC announced a coordinated transition to 12-inch photomasks for High NA EUV. This technology collaboration does not quantify current manufacturing dependence.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "tesla16",
+      "publisher": "NVIDIA",
+      "documentTitle": "NVIDIA third-quarter fiscal 2017 results",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2017",
+      "publicationDate": "2016-11-10",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "2016 DRIVE PX 2 announcement",
+      "supportingExcerpt": "NVIDIA reported its 2016 announcement that the DRIVE PX 2 platform would power an Autopilot system for specified Tesla models. This is a historical announcement.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "h20-8k",
+      "publisher": "NVIDIA · SEC EDGAR",
+      "documentTitle": "NVIDIA Form 8-K on H20 export licensing",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm",
+      "publicationDate": "2025-04-15",
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "April 9 and 14, 2025 notices",
+      "supportingExcerpt": "NVIDIA reports that the U.S. government informed it of the H20 export license requirement on April 9, 2025. The filing describes the scope at that date.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "amd",
+      "publisher": "AMD",
+      "documentTitle": "AMD Instinct accelerator specifications",
+      "sourceUrl": "https://www.amd.com/en/products/specifications/accelerators.html",
+      "alternateUrl": "https://www.amd.com/content/dam/amd/en/documents/instinct-tech-docs/product-briefs/amd-instinct-gpu-family-brochure.pdf",
+      "publicationDate": null,
+      "accessedAt": "2026-12-01",
+      "reportingPeriod": "MI300X launch listed as December 2023",
+      "supportingExcerpt": "AMD lists the Instinct MI300X with TSMC 5 nm and 6 nm FinFET lithography.",
+      "evidenceType": "official reference"
+    }
+  ],
+  "events": [
+    {
+      "id": "h20",
+      "date": "2025-04-09",
+      "title": "NVIDIA H20 licensing requirement",
+      "detail": "NVIDIA describes a U.S. export-license requirement affecting H20 exports to China in April 2025. This record is historical and does not summarize current rules.",
+      "regionId": "cn",
+      "nodeIds": [
+        "nvidia"
+      ],
+      "evidenceId": "h20-8k"
+    },
+    {
+      "id": "apple-us",
+      "date": "2025-08-06",
+      "title": "Apple discloses Arizona sourcing",
+      "detail": "Apple identifies itself as the first and largest customer of TSMC’s Arizona factory. The statement is facility-specific.",
+      "regionId": "us",
+      "nodeIds": [
+        "apple",
+        "tsmc",
+        "arizona"
+      ],
+      "evidenceId": "amp"
+    },
+    {
+      "id": "euv",
+      "date": "2026-09-08",
+      "title": "TSMC and ASML disclose photomask initiative",
+      "detail": "The companies announce a development initiative for large-format High NA EUV photomasks.",
+      "regionId": null,
+      "nodeIds": [
+        "tsmc",
+        "asml"
+      ],
+      "evidenceId": "asml26"
+    },
+    {
+      "id": "blackwell-launch",
+      "date": "2024-03-18",
+      "title": "NVIDIA announces Blackwell",
+      "detail": "The announcement identifies the custom TSMC 4NP manufacturing process for Blackwell GPUs.",
+      "regionId": null,
+      "nodeIds": [
+        "nvidia",
+        "b200",
+        "tsmc"
+      ],
+      "evidenceId": "blackwell"
+    }
+  ]
+}
