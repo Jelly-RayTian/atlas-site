@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "snapshotDate": "2026-12-01",
+  "snapshotDate": "2026-12-02",
   "nodes": [
     {
       "id": "nvidia",
@@ -9,7 +9,8 @@
       "sourceIds": [
         "nv26",
         "nv25",
-        "blackwell"
+        "blackwell",
+        "nvidia-q3fy27"
       ],
       "kind": "company",
       "legalName": "NVIDIA Corporation",
@@ -223,7 +224,9 @@
       "displayName": "SK hynix",
       "description": "NVIDIA identifies SK hynix as a memory supplier. The filing does not allocate sourcing volumes or identify the use in specific B200 units.",
       "sourceIds": [
-        "nv26"
+        "nv26",
+        "hynix-asml",
+        "hynix-nv-memory"
       ],
       "kind": "company",
       "legalName": "SK hynix Inc.",
@@ -239,9 +242,10 @@
     {
       "id": "micron",
       "displayName": "Micron",
-      "description": "NVIDIA identifies Micron as a memory supplier at company level.",
+      "description": "NVIDIA identifies Micron as a memory supplier. Micron also reported HBM4 volume shipments for Vera Rubin.",
       "sourceIds": [
-        "nv26"
+        "nv26",
+        "micron-rubin"
       ],
       "kind": "company",
       "legalName": "Micron Technology, Inc.",
@@ -259,7 +263,8 @@
       "displayName": "Foxconn",
       "description": "Hon Hai is among NVIDIA’s disclosed assembly, testing and packaging contractors.",
       "sourceIds": [
-        "nv26"
+        "nv26",
+        "rubin-production"
       ],
       "kind": "company",
       "legalName": "Hon Hai Precision Industry Co., Ltd.",
@@ -278,7 +283,8 @@
       "description": "Works with semiconductor manufacturers on lithography technology. The dataset documents a historical TSMC program and a disclosed 2026 development initiative.",
       "sourceIds": [
         "asml",
-        "asml26"
+        "asml26",
+        "hynix-asml"
       ],
       "kind": "company",
       "legalName": "ASML Holding N.V.",
@@ -386,7 +392,8 @@
       "displayName": "Corning",
       "description": "Apple describes Corning as a longstanding manufacturing partner and announces expansion at Harrodsburg.",
       "sourceIds": [
-        "amp"
+        "amp",
+        "corning-optics"
       ],
       "kind": "company",
       "legalName": "Corning Incorporated",
@@ -423,7 +430,8 @@
       "description": "Disclosed Apple packaging partner. Peoria program details are forward-looking as disclosed.",
       "sourceIds": [
         "amkor",
-        "amp"
+        "amp",
+        "amkor-tsmc-az"
       ],
       "kind": "company",
       "legalName": "Amkor Technology, Inc.",
@@ -451,6 +459,509 @@
       "industry": "Semiconductor foundry",
       "logo": "GF",
       "website": "https://www.gf.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "wistron",
+      "displayName": "Wistron",
+      "description": "NVIDIA identifies Wistron as a contractor for assembly, testing and packaging.",
+      "sourceIds": [
+        "nv26",
+        "rubin-production",
+        "wiwynn-26q3"
+      ],
+      "kind": "company",
+      "legalName": "Wistron Corporation",
+      "ticker": "3231",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "industry": "Contract manufacturing",
+      "logo": "WI",
+      "website": "https://www.wistron.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "fabrinet",
+      "displayName": "Fabrinet",
+      "description": "Cayman Islands-domiciled contract manufacturer. Its public filing identifies NVIDIA as a customer and reports the share of Fabrinet revenue it represents.",
+      "sourceIds": [
+        "fabrinet26",
+        "nv26"
+      ],
+      "kind": "company",
+      "legalName": "Fabrinet",
+      "ticker": "FN",
+      "exchange": "NYSE",
+      "country": "Cayman Islands",
+      "industry": "Optical and electronics manufacturing",
+      "logo": "FN",
+      "website": "https://fabrinet.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "coherent",
+      "displayName": "Coherent",
+      "description": "Disclosed NVIDIA advanced optics collaboration and issued common stock to NVIDIA.",
+      "sourceIds": [
+        "coherent-optics",
+        "coherent-equity"
+      ],
+      "kind": "company",
+      "legalName": "Coherent Corp.",
+      "ticker": "COHR",
+      "exchange": "NYSE",
+      "country": "United States",
+      "industry": "Optics and photonics",
+      "logo": "COH",
+      "website": "https://www.coherent.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "lumentum",
+      "displayName": "Lumentum",
+      "description": "Disclosed NVIDIA advanced laser agreement and issued convertible preferred stock to NVIDIA.",
+      "sourceIds": [
+        "lumentum-optics",
+        "lumentum-equity"
+      ],
+      "kind": "company",
+      "legalName": "Lumentum Holdings Inc.",
+      "ticker": "LITE",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Optics and photonics",
+      "logo": "LU",
+      "website": "https://www.lumentum.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "coreweave",
+      "displayName": "CoreWeave",
+      "description": "Discloses NVIDIA as a GPU supplier, customer for qualifying residual compute capacity and investor.",
+      "sourceIds": [
+        "coreweave-order",
+        "coreweave-strategy"
+      ],
+      "kind": "company",
+      "legalName": "CoreWeave, Inc.",
+      "ticker": "CRWV",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Cloud infrastructure",
+      "logo": "CW",
+      "website": "https://www.coreweave.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "iren",
+      "displayName": "IREN",
+      "description": "Discloses separate cloud services agreements with Microsoft and NVIDIA.",
+      "sourceIds": [
+        "iren26",
+        "iren-nvidia-cloud",
+        "iren-strategy"
+      ],
+      "kind": "company",
+      "legalName": "IREN Limited",
+      "ticker": "IREN",
+      "exchange": "NASDAQ",
+      "country": "Australia",
+      "industry": "Cloud infrastructure",
+      "logo": "IR",
+      "website": "https://iren.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "openai",
+      "displayName": "OpenAI",
+      "description": "Discloses NVIDIA infrastructure plans and use of its systems through cloud providers.",
+      "sourceIds": [
+        "openai-nv-loi",
+        "openai-nv-rubin",
+        "nvidia-q3fy27-cfo"
+      ],
+      "kind": "company",
+      "legalName": "OpenAI Group PBC",
+      "ticker": "",
+      "exchange": "",
+      "country": "United States",
+      "industry": "AI research and products",
+      "logo": "OA",
+      "website": "https://openai.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "sb-energy",
+      "displayName": "SB Energy",
+      "description": "Developer of the PORTS-Pike Technology Campus referenced in NVIDIA’s credit support disclosure.",
+      "sourceIds": [
+        "nvidia-q3fy27-cfo"
+      ],
+      "kind": "company",
+      "legalName": "SB Energy Corp.",
+      "ticker": "",
+      "exchange": "",
+      "country": "United States",
+      "industry": "Energy and data-center infrastructure",
+      "logo": "SB",
+      "website": "https://sbenergy.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "anthropic",
+      "displayName": "Anthropic",
+      "description": "Disclosed separate Azure and Colossus 1 compute agreements.",
+      "sourceIds": [
+        "anthropic-azure",
+        "anthropic-spacex"
+      ],
+      "kind": "company",
+      "legalName": "Anthropic PBC",
+      "ticker": "",
+      "exchange": "",
+      "country": "United States",
+      "industry": "AI research and products",
+      "logo": "AN",
+      "website": "https://www.anthropic.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "spacex",
+      "displayName": "SpaceX",
+      "description": "Named by Anthropic as provider of Colossus 1 compute capacity. NVIDIA also disclosed a SpaceXAI Vera CPU deployment plan.",
+      "sourceIds": [
+        "anthropic-spacex",
+        "spacexai-vera",
+        "spacex-26q3"
+      ],
+      "kind": "company",
+      "legalName": "Space Exploration Technologies Corp.",
+      "ticker": "SPCX",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Aeronautics and compute infrastructure",
+      "logo": "SX",
+      "website": "https://www.spacex.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "marvell",
+      "displayName": "Marvell",
+      "description": "Named NVLink Fusion collaborator and recipient of NVIDIA equity investment.",
+      "sourceIds": [
+        "marvell-nvlink"
+      ],
+      "kind": "company",
+      "legalName": "Marvell Technology, Inc.",
+      "ticker": "MRVL",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductors and networking",
+      "logo": "MR",
+      "website": "https://www.marvell.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "intel",
+      "displayName": "Intel",
+      "description": "Announced joint NVIDIA product plans and disclosed a completed private placement to NVIDIA.",
+      "sourceIds": [
+        "intel-nvidia-design",
+        "intel-nvidia-equity"
+      ],
+      "kind": "company",
+      "legalName": "Intel Corporation",
+      "ticker": "INTC",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductors",
+      "logo": "IN",
+      "website": "https://www.intel.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "oracle",
+      "displayName": "Oracle",
+      "description": "Reports general availability of GB200 bare-metal instances on Oracle Cloud Infrastructure.",
+      "sourceIds": [
+        "oracle-gb200"
+      ],
+      "kind": "company",
+      "legalName": "Oracle Corporation",
+      "ticker": "ORCL",
+      "exchange": "NYSE",
+      "country": "United States",
+      "industry": "Cloud infrastructure",
+      "logo": "OR",
+      "website": "https://www.oracle.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "nebius",
+      "displayName": "Nebius",
+      "description": "Reports GB200 availability for cloud customers in Europe.",
+      "sourceIds": [
+        "nebius-gb200"
+      ],
+      "kind": "company",
+      "legalName": "Nebius Group N.V.",
+      "ticker": "NBIS",
+      "exchange": "NASDAQ",
+      "country": "Netherlands",
+      "industry": "Cloud infrastructure",
+      "logo": "NE",
+      "website": "https://nebius.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "applied-materials",
+      "displayName": "Applied Materials",
+      "description": "TSMC publicly recognizes the company for development and production support.",
+      "sourceIds": [
+        "tsmc-suppliers25"
+      ],
+      "kind": "company",
+      "legalName": "Applied Materials, Inc.",
+      "ticker": "AMAT",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductor equipment",
+      "logo": "AMAT",
+      "website": "https://www.appliedmaterials.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "lam",
+      "displayName": "Lam Research",
+      "description": "Disclosed joint dry-resist EUV development with SK hynix.",
+      "sourceIds": [
+        "lam-hynix-euv"
+      ],
+      "kind": "company",
+      "legalName": "Lam Research Corporation",
+      "ticker": "LRCX",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductor equipment",
+      "logo": "LAM",
+      "website": "https://www.lamresearch.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "kla",
+      "displayName": "KLA",
+      "description": "TSMC recognizes KLA for production support.",
+      "sourceIds": [
+        "tsmc-suppliers25"
+      ],
+      "kind": "company",
+      "legalName": "KLA Corporation",
+      "ticker": "KLAC",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Semiconductor process control",
+      "logo": "KLA",
+      "website": "https://www.kla.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "tokyo-electron",
+      "displayName": "Tokyo Electron",
+      "description": "TSMC recognizes Tokyo Electron for technology collaboration and production support.",
+      "sourceIds": [
+        "tsmc-suppliers24"
+      ],
+      "kind": "company",
+      "legalName": "Tokyo Electron Limited",
+      "ticker": "8035",
+      "exchange": "TSE",
+      "country": "Japan",
+      "industry": "Semiconductor equipment",
+      "logo": "TEL",
+      "website": "https://www.tel.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "advantest",
+      "displayName": "Advantest",
+      "description": "Discloses longtime chip-testing work with TSMC.",
+      "sourceIds": [
+        "tsmc-3dfabric"
+      ],
+      "kind": "company",
+      "legalName": "Advantest Corporation",
+      "ticker": "6857",
+      "exchange": "TSE",
+      "country": "Japan",
+      "industry": "Semiconductor test equipment",
+      "logo": "ADV",
+      "website": "https://www.advantest.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "delta-electronics",
+      "displayName": "Delta Electronics",
+      "description": "Disclosed NVIDIA 800 VDC architecture work. Parent of the separate listed Delta Electronics Thailand entity.",
+      "sourceIds": [
+        "delta-800v",
+        "delta-thailand25"
+      ],
+      "kind": "company",
+      "legalName": "Delta Electronics, Inc.",
+      "ticker": "2308",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "industry": "Power and cooling infrastructure",
+      "logo": "DEL",
+      "website": "https://www.deltaww.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "delta-thailand",
+      "displayName": "Delta Electronics Thailand",
+      "description": "Thai listed subsidiary of Delta Electronics, Inc. Company records do not attribute the Taiwan parent’s NVIDIA program to this entity.",
+      "sourceIds": [
+        "delta-thailand25"
+      ],
+      "kind": "company",
+      "legalName": "Delta Electronics (Thailand) Public Company Limited",
+      "ticker": "DELTA",
+      "exchange": "SET",
+      "country": "Thailand",
+      "industry": "Power electronics",
+      "logo": "DET",
+      "website": "https://www.deltathailand.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "vertiv",
+      "displayName": "Vertiv",
+      "description": "Disclosed NVIDIA collaboration on 800 VDC engineering.",
+      "sourceIds": [
+        "vertiv-800v"
+      ],
+      "kind": "company",
+      "legalName": "Vertiv Holdings Co",
+      "ticker": "VRT",
+      "exchange": "NYSE",
+      "country": "United States",
+      "industry": "Data center infrastructure",
+      "logo": "VRT",
+      "website": "https://www.vertiv.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "qct",
+      "displayName": "Quanta Cloud Technology",
+      "description": "NVIDIA names QCT in the Vera Rubin platform production ramp.",
+      "sourceIds": [
+        "rubin-production"
+      ],
+      "kind": "company",
+      "legalName": "Quanta Cloud Technology (QCT)",
+      "ticker": "",
+      "exchange": "",
+      "country": "Taiwan",
+      "industry": "Cloud systems integration",
+      "logo": "QCT",
+      "website": "https://www.qct.io",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "wiwynn",
+      "displayName": "Wiwynn",
+      "description": "Named in NVIDIA’s Vera Rubin production ramp. Wiwynn identifies Wistron as its parent and ultimate controlling party.",
+      "sourceIds": [
+        "rubin-production",
+        "wiwynn-26q3"
+      ],
+      "kind": "company",
+      "legalName": "Wiwynn Corporation",
+      "ticker": "6669",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "industry": "Cloud systems integration",
+      "logo": "WY",
+      "website": "https://www.wiwynn.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "supermicro",
+      "displayName": "Supermicro",
+      "description": "NVIDIA names Supermicro in the Vera Rubin production ramp.",
+      "sourceIds": [
+        "rubin-production"
+      ],
+      "kind": "company",
+      "legalName": "Super Micro Computer, Inc.",
+      "ticker": "SMCI",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Server systems",
+      "logo": "SM",
+      "website": "https://www.supermicro.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "dell",
+      "displayName": "Dell Technologies",
+      "description": "Dell reports initial deliveries of its Vera Rubin systems to CoreWeave.",
+      "sourceIds": [
+        "rubin-production",
+        "dell-coreweave-rubin"
+      ],
+      "kind": "company",
+      "legalName": "Dell Technologies Inc.",
+      "ticker": "DELL",
+      "exchange": "NYSE",
+      "country": "United States",
+      "industry": "Server systems",
+      "logo": "DE",
+      "website": "https://www.dell.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "meta",
+      "displayName": "Meta",
+      "description": "NVIDIA distinguishes existing adoption of its technology by Meta from plans for large-scale Blackwell and Rubin deployments.",
+      "sourceIds": [
+        "meta-nvidia-infrastructure"
+      ],
+      "kind": "company",
+      "legalName": "Meta Platforms, Inc.",
+      "ticker": "META",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "Technology and AI infrastructure",
+      "logo": "META",
+      "website": "https://www.meta.com",
       "financialPeriods": [],
       "coverage": "Relationship only"
     },
@@ -939,12 +1450,13 @@
       "validFrom": null,
       "validTo": null,
       "evidenceIds": [
-        "nv26"
+        "nv26",
+        "micron-rubin"
       ],
       "verificationStatus": "Officially Disclosed",
-      "lastVerifiedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-02",
       "independentlyCorroborated": false,
-      "note": "No quantitative dependency is disclosed for this relationship."
+      "note": "NVIDIA names Micron as a memory source. Micron reports calendar Q1 2026 volume shipments of 36 GB 12-high HBM4 designed for Vera Rubin. B200 allocation and Micron’s NVIDIA sourcing share are undisclosed."
     },
     {
       "id": "foxconn-nvidia",
@@ -1871,6 +2383,1184 @@
       "note": "No quantitative dependency is disclosed for this relationship."
     },
     {
+      "id": "tsmc-nvidia-cowos",
+      "sourceId": "tsmc",
+      "targetId": "nvidia",
+      "relationshipType": "Manufacturing partner",
+      "label": "CoWoS advanced packaging",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26",
+        "tsmc-3dfabric"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA confirmed TSMC CoWoS use across several GPU generations in 2022. Its FY2026 Form 10-K confirms ongoing use of CoWoS technology at company level. No fab, model allocation or capacity share is assigned."
+    },
+    {
+      "id": "applied-tsmc-support",
+      "sourceId": "applied-materials",
+      "targetId": "tsmc",
+      "relationshipType": "Industry program",
+      "label": "Technology and production support",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-11-26",
+      "validTo": null,
+      "evidenceIds": [
+        "tsmc-suppliers25"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "TSMC named Applied Materials in its supplier awards. Specific tools and NVIDIA fab or capacity allocation are undisclosed."
+    },
+    {
+      "id": "kla-tsmc-support",
+      "sourceId": "kla",
+      "targetId": "tsmc",
+      "relationshipType": "Industry program",
+      "label": "Production support",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-11-26",
+      "validTo": null,
+      "evidenceIds": [
+        "tsmc-suppliers25"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "TSMC named KLA for production support. This evidence does not identify a specific process, facility or NVIDIA allocation."
+    },
+    {
+      "id": "tel-tsmc-support",
+      "sourceId": "tokyo-electron",
+      "targetId": "tsmc",
+      "relationshipType": "Industry program",
+      "label": "Technology and production support",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": "2024-12-02",
+      "validTo": null,
+      "evidenceIds": [
+        "tsmc-suppliers24"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "TSMC’s supplier award establishes a dated company-level relationship. It does not allocate capacity."
+    },
+    {
+      "id": "lam-skhynix-dry-euv",
+      "sourceId": "lam",
+      "targetId": "skhynix",
+      "relationshipType": "Announced collaboration",
+      "label": "Dry-resist EUV for DRAM",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2022,
+      "validFrom": "2022-06-14",
+      "validTo": null,
+      "evidenceIds": [
+        "lam-hynix-euv"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The parties announced DRAM development work. This source does not establish etch-tool orders for an NVIDIA HBM line."
+    },
+    {
+      "id": "advantest-tsmc-testing",
+      "sourceId": "advantest",
+      "targetId": "tsmc",
+      "relationshipType": "Industry program",
+      "label": "Chip-testing collaboration",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2022,
+      "validFrom": "2022-10-27",
+      "validTo": null,
+      "evidenceIds": [
+        "tsmc-3dfabric"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Advantest describes longstanding chip-test work with TSMC. The disclosure does not identify an NVIDIA-specific logic test program."
+    },
+    {
+      "id": "hynix-nvidia-memory-plan",
+      "sourceId": "skhynix",
+      "targetId": "nvidia",
+      "relationshipType": "Announced collaboration",
+      "label": "Next-generation memory technology",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-06-07",
+      "validTo": null,
+      "evidenceIds": [
+        "hynix-nv-memory"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The companies announced a multiyear technology collaboration. Product procurement allocation is undisclosed."
+    },
+    {
+      "id": "delta-nvidia-800v",
+      "sourceId": "delta-electronics",
+      "targetId": "nvidia",
+      "relationshipType": "Announced collaboration",
+      "label": "800 VDC power and cooling architecture",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-28",
+      "validTo": null,
+      "evidenceIds": [
+        "delta-800v"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Delta describes architecture tailoring and collaboration. Shipment and procurement allocations are undisclosed."
+    },
+    {
+      "id": "delta-thailand-ownership",
+      "sourceId": "delta-electronics",
+      "targetId": "delta-thailand",
+      "relationshipType": "Subsidiary",
+      "label": "Separate Thai listed subsidiary",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "delta-thailand25"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The relationship describes corporate control, without assigning the parent’s supply contracts to the subsidiary."
+    },
+    {
+      "id": "vertiv-nvidia-800v",
+      "sourceId": "vertiv",
+      "targetId": "nvidia",
+      "relationshipType": "Announced collaboration",
+      "label": "800 VDC infrastructure engineering",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-10-13",
+      "validTo": null,
+      "evidenceIds": [
+        "vertiv-800v"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The disclosure describes engineering readiness for future infrastructure. It does not report delivered volume."
+    },
+    {
+      "id": "nvidia-foxconn-rubin",
+      "sourceId": "nvidia",
+      "targetId": "foxconn",
+      "relationshipType": "Industry program",
+      "label": "Vera Rubin systems production ramp",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-31",
+      "validTo": null,
+      "evidenceIds": [
+        "rubin-production"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA names this organization in the Vera Rubin production ecosystem. Bilateral orders and volumes are undisclosed."
+    },
+    {
+      "id": "nvidia-qct-rubin",
+      "sourceId": "nvidia",
+      "targetId": "qct",
+      "relationshipType": "Industry program",
+      "label": "Vera Rubin systems production ramp",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-31",
+      "validTo": null,
+      "evidenceIds": [
+        "rubin-production"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA names this organization in the Vera Rubin production ecosystem. Bilateral orders and volumes are undisclosed."
+    },
+    {
+      "id": "nvidia-wiwynn-rubin",
+      "sourceId": "nvidia",
+      "targetId": "wiwynn",
+      "relationshipType": "Industry program",
+      "label": "Vera Rubin systems production ramp",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-31",
+      "validTo": null,
+      "evidenceIds": [
+        "rubin-production"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA names this organization in the Vera Rubin production ecosystem. Bilateral orders and volumes are undisclosed."
+    },
+    {
+      "id": "nvidia-supermicro-rubin",
+      "sourceId": "nvidia",
+      "targetId": "supermicro",
+      "relationshipType": "Industry program",
+      "label": "Vera Rubin systems production ramp",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-31",
+      "validTo": null,
+      "evidenceIds": [
+        "rubin-production"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA names this organization in the Vera Rubin production ecosystem. Bilateral orders and volumes are undisclosed."
+    },
+    {
+      "id": "nvidia-dell-rubin",
+      "sourceId": "nvidia",
+      "targetId": "dell",
+      "relationshipType": "Industry program",
+      "label": "Vera Rubin systems production ramp",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-31",
+      "validTo": null,
+      "evidenceIds": [
+        "rubin-production"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA names this organization in the Vera Rubin production ecosystem. Bilateral orders and volumes are undisclosed."
+    },
+    {
+      "id": "wistron-wiwynn-parent",
+      "sourceId": "wistron",
+      "targetId": "wiwynn",
+      "relationshipType": "Subsidiary",
+      "label": "Parent and ultimate controlling party",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "wiwynn-26q3"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Wiwynn reports Wistron held 33.71% of its outstanding shares at September 30, 2026. The reported controlling relationship does not assign Wistron customer contracts to Wiwynn."
+    },
+    {
+      "id": "dell-coreweave-rubin",
+      "sourceId": "dell",
+      "targetId": "coreweave",
+      "relationshipType": "Direct supplier",
+      "label": "Vera Rubin system shipments",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "dell-coreweave-rubin"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Dell announced initial shipments to CoreWeave. Unit counts and contract value are undisclosed."
+    },
+    {
+      "id": "nvidia-meta-ai",
+      "sourceId": "nvidia",
+      "targetId": "meta",
+      "relationshipType": "Industry program",
+      "label": "AI infrastructure technology adoption",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-02-17",
+      "validTo": null,
+      "evidenceIds": [
+        "meta-nvidia-infrastructure"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Scope covers disclosed Grace CPU, Spectrum-X and Confidential Computing adoption. The longer-term Blackwell and Rubin rollout has separate deployment plans."
+    },
+    {
+      "id": "nvidia-meta-ramp",
+      "sourceId": "nvidia",
+      "targetId": "meta",
+      "relationshipType": "Announced collaboration",
+      "label": "Blackwell and Rubin rollout plan",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-02-17",
+      "validTo": null,
+      "evidenceIds": [
+        "meta-nvidia-infrastructure"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The release describes a multiyear deployment plan reaching millions of GPUs. It does not report those volumes as received."
+    },
+    {
+      "id": "wistron-nvidia",
+      "sourceId": "wistron",
+      "targetId": "nvidia",
+      "relationshipType": "Manufacturing partner",
+      "label": "Assembly, testing & packaging",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "fabrinet-nvidia",
+      "sourceId": "fabrinet",
+      "targetId": "nvidia",
+      "relationshipType": "Manufacturing partner",
+      "label": "Assembly, testing & packaging",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nv26",
+        "fabrinet26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "fabrinet-nvidia-fy2026",
+      "sourceId": "fabrinet",
+      "targetId": "nvidia",
+      "relationshipType": "Direct customer",
+      "label": "NVIDIA share of Fabrinet revenue",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.163,
+      "exposureDenominator": "Fabrinet consolidated revenue",
+      "exposurePeriod": "FY2026",
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": "2026-06-26",
+      "evidenceIds": [
+        "fabrinet26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA is a named customer in Fabrinet’s filing. This share measures Fabrinet’s exposure to NVIDIA demand."
+    },
+    {
+      "id": "fabrinet-nvidia-fy2025",
+      "sourceId": "fabrinet",
+      "targetId": "nvidia",
+      "relationshipType": "Direct customer",
+      "label": "NVIDIA share of Fabrinet revenue",
+      "direction": "provider-to-dependent",
+      "propagation": "demand",
+      "productScope": null,
+      "revenueExposure": 0.276,
+      "exposureDenominator": "Fabrinet consolidated revenue",
+      "exposurePeriod": "FY2025",
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": "2025-06-27",
+      "evidenceIds": [
+        "fabrinet26"
+      ],
+      "verificationStatus": "Historical",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA is a named customer in Fabrinet’s filing. This share measures Fabrinet’s exposure to NVIDIA demand."
+    },
+    {
+      "id": "asml-skhynix",
+      "sourceId": "asml",
+      "targetId": "skhynix",
+      "relationshipType": "Indirect supplier",
+      "label": "High NA EUV equipment at M16",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-09-03",
+      "validTo": null,
+      "evidenceIds": [
+        "hynix-asml"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Installation is disclosed at SK hynix’s Icheon M16 fab. The evidence does not identify an NVIDIA-dependent line or quantify facility dependency."
+    },
+    {
+      "id": "nvidia-coreweave-gpu",
+      "sourceId": "nvidia",
+      "targetId": "coreweave",
+      "relationshipType": "Direct supplier",
+      "label": "GPU supply",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "coreweave-order"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "CoreWeave identifies NVIDIA as a supplier in its Form 8-K; volumes and purchase share are undisclosed."
+    },
+    {
+      "id": "nvidia-oracle-gb200",
+      "sourceId": "nvidia",
+      "targetId": "oracle",
+      "relationshipType": "Cloud deployment",
+      "label": "OCI GB200 availability",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-06-12",
+      "validTo": null,
+      "evidenceIds": [
+        "oracle-gb200"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "nvidia-nebius-gb200",
+      "sourceId": "nvidia",
+      "targetId": "nebius",
+      "relationshipType": "Cloud deployment",
+      "label": "Nebius GB200 availability",
+      "direction": "provider-to-dependent",
+      "propagation": "operational",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-06-11",
+      "validTo": null,
+      "evidenceIds": [
+        "nebius-gb200"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "amkor-tsmc-mou",
+      "sourceId": "amkor",
+      "targetId": "tsmc",
+      "relationshipType": "Announced collaboration",
+      "label": "Arizona packaging memorandum",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2024,
+      "validFrom": "2024-10-04",
+      "validTo": null,
+      "evidenceIds": [
+        "amkor-tsmc-az"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The memorandum covers possible future packaging and testing collaboration. This record makes no customer allocation."
+    },
+    {
+      "id": "coherent-nvidia-optics",
+      "sourceId": "coherent",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Advanced optics commitment",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-03-02",
+      "validTo": null,
+      "evidenceIds": [
+        "coherent-optics"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Nonexclusive agreement with future capacity rights and a disclosed multibillion-dollar purchase commitment. Shipment volumes are undisclosed."
+    },
+    {
+      "id": "nvidia-coherent-stock",
+      "sourceId": "nvidia",
+      "targetId": "coherent",
+      "relationshipType": "Equity investment",
+      "label": "USD 2B common equity placement",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-03-02",
+      "validTo": null,
+      "evidenceIds": [
+        "coherent-equity",
+        "coherent-optics"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Coherent’s filing confirms stock was issued and sold to NVIDIA."
+    },
+    {
+      "id": "lumentum-nvidia-optics",
+      "sourceId": "lumentum",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Advanced laser commitment",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-03-02",
+      "validTo": null,
+      "evidenceIds": [
+        "lumentum-optics"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Nonexclusive agreement with future capacity rights and a disclosed multibillion-dollar purchase commitment. Shipment volumes are undisclosed."
+    },
+    {
+      "id": "nvidia-lumentum-stock",
+      "sourceId": "nvidia",
+      "targetId": "lumentum",
+      "relationshipType": "Equity investment",
+      "label": "USD 2B preferred equity placement",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-03-02",
+      "validTo": null,
+      "evidenceIds": [
+        "lumentum-equity",
+        "lumentum-optics"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Lumentum’s filing confirms convertible preferred stock was issued and sold to NVIDIA."
+    },
+    {
+      "id": "corning-nvidia-optics",
+      "sourceId": "corning",
+      "targetId": "nvidia",
+      "relationshipType": "Announced collaboration",
+      "label": "Optical connectivity manufacturing",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-06",
+      "validTo": null,
+      "evidenceIds": [
+        "corning-optics"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The disclosure describes plans to expand U.S. optics manufacturing capacity."
+    },
+    {
+      "id": "coreweave-nvidia-capacity",
+      "sourceId": "coreweave",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Conditional residual-capacity order",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-09-09",
+      "validTo": null,
+      "evidenceIds": [
+        "coreweave-order"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "USD 6.3 billion was the initial order amount. The order covers qualifying residual capacity through 2032 subject to contractual conditions."
+    },
+    {
+      "id": "nvidia-coreweave-strategy",
+      "sourceId": "nvidia",
+      "targetId": "coreweave",
+      "relationshipType": "Announced collaboration",
+      "label": "AI factory expansion objective",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-01-26",
+      "validTo": null,
+      "evidenceIds": [
+        "coreweave-strategy"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "More than 5 GW by 2030 is CoreWeave’s stated objective under the collaboration."
+    },
+    {
+      "id": "nvidia-coreweave-equity",
+      "sourceId": "nvidia",
+      "targetId": "coreweave",
+      "relationshipType": "Equity investment",
+      "label": "USD 2B Class A stock investment",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-01-26",
+      "validTo": null,
+      "evidenceIds": [
+        "coreweave-strategy"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The announcement reports a completed NVIDIA investment in CoreWeave Class A common stock."
+    },
+    {
+      "id": "iren-microsoft-capacity",
+      "sourceId": "iren",
+      "targetId": "microsoft",
+      "relationshipType": "Capacity agreement",
+      "label": "Horizon GPU services agreement",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-11-02",
+      "validTo": null,
+      "evidenceIds": [
+        "iren26"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The disclosed total is approximately USD 9.7 billion through 2031. IREN reported that Microsoft accepted Horizon 1 in August 2026. Remaining tranches have separate delivery schedules."
+    },
+    {
+      "id": "iren-nvidia-capacity",
+      "sourceId": "iren",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Five-year cloud services contract",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-07",
+      "validTo": null,
+      "evidenceIds": [
+        "iren26",
+        "iren-nvidia-cloud"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The disclosed five-year contract value is approximately USD 3.4 billion for NVIDIA internal AI and research workloads."
+    },
+    {
+      "id": "nvidia-iren-strategy",
+      "sourceId": "nvidia",
+      "targetId": "iren",
+      "relationshipType": "Announced collaboration",
+      "label": "Up to 5 GW infrastructure plan",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-07",
+      "validTo": null,
+      "evidenceIds": [
+        "iren-strategy"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The release describes planned deployments and a conditional stock purchase right."
+    },
+    {
+      "id": "nvidia-openai-loi",
+      "sourceId": "nvidia",
+      "targetId": "openai",
+      "relationshipType": "Announced collaboration",
+      "label": "September 2025 infrastructure letter of intent",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-09-22",
+      "validTo": null,
+      "evidenceIds": [
+        "openai-nv-loi"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The at-least-10-GW buildout and up-to-USD-100-billion investment were intentions in the September 2025 letter."
+    },
+    {
+      "id": "nvidia-openai-rubin",
+      "sourceId": "nvidia",
+      "targetId": "openai",
+      "relationshipType": "Announced collaboration",
+      "label": "Vera Rubin inference and training plan",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-02-27",
+      "validTo": null,
+      "evidenceIds": [
+        "openai-nv-rubin"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "OpenAI describes 3 GW of inference and 2 GW of training in a later capacity plan. The figures are recorded separately from the September 2025 letter."
+    },
+    {
+      "id": "nvidia-sb-energy-credit",
+      "sourceId": "nvidia",
+      "targetId": "sb-energy",
+      "relationshipType": "Credit support",
+      "label": "PORTS-Pike phased credit support",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-q3fy27-cfo"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Up to USD 105 billion is maximum exposure; guarantees take effect as individual buildings become ready. NVIDIA reported no payments under its guarantees in the quarterly commentary."
+    },
+    {
+      "id": "sb-energy-openai-leases",
+      "sourceId": "sb-energy",
+      "targetId": "openai",
+      "relationshipType": "Capacity agreement",
+      "label": "PORTS-Pike leases",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-q3fy27-cfo"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA reports that the August arrangement covers 20-year OpenAI leases at an approximately 4.25 GW buildout. Buildings become available by phase."
+    },
+    {
+      "id": "microsoft-anthropic-capacity",
+      "sourceId": "microsoft",
+      "targetId": "anthropic",
+      "relationshipType": "Capacity agreement",
+      "label": "Azure capacity purchase commitment",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-11-18",
+      "validTo": null,
+      "evidenceIds": [
+        "anthropic-azure"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Anthropic committed to purchase USD 30 billion in Azure capacity and to contract for up to 1 GW of additional capacity."
+    },
+    {
+      "id": "nvidia-anthropic-commitment",
+      "sourceId": "nvidia",
+      "targetId": "anthropic",
+      "relationshipType": "Announced collaboration",
+      "label": "Announced investment commitment",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-11-18",
+      "validTo": null,
+      "evidenceIds": [
+        "anthropic-azure"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA announced a commitment to invest up to USD 10 billion. The announcement did not disclose amounts paid."
+    },
+    {
+      "id": "spacex-anthropic-capacity",
+      "sourceId": "spacex",
+      "targetId": "anthropic",
+      "relationshipType": "Capacity agreement",
+      "label": "Colossus 1 compute access",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-05-06",
+      "validTo": null,
+      "evidenceIds": [
+        "anthropic-spacex"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The signed agreement describes access to more than 300 MW and over 220,000 NVIDIA GPUs. Utilization was undisclosed."
+    },
+    {
+      "id": "nvidia-spacex-vera",
+      "sourceId": "nvidia",
+      "targetId": "spacex",
+      "relationshipType": "Announced collaboration",
+      "label": "SpaceXAI Vera CPU deployment plan",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-08-24",
+      "validTo": null,
+      "evidenceIds": [
+        "spacexai-vera"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA announced a planned Vera CPU deployment for SpaceXAI. The announcement does not establish completed delivery."
+    },
+    {
+      "id": "marvell-nvidia-nvlink",
+      "sourceId": "marvell",
+      "targetId": "nvidia",
+      "relationshipType": "Announced collaboration",
+      "label": "NVLink Fusion integration",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-03-31",
+      "validTo": null,
+      "evidenceIds": [
+        "marvell-nvlink"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The disclosure describes planned ecosystem integration for custom silicon and networking."
+    },
+    {
+      "id": "nvidia-marvell-equity",
+      "sourceId": "nvidia",
+      "targetId": "marvell",
+      "relationshipType": "Equity investment",
+      "label": "USD 2B investment",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-03-31",
+      "validTo": null,
+      "evidenceIds": [
+        "marvell-nvlink"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA stated that it had invested USD 2 billion in Marvell."
+    },
+    {
+      "id": "intel-nvidia-design",
+      "sourceId": "intel",
+      "targetId": "nvidia",
+      "relationshipType": "Announced collaboration",
+      "label": "Joint AI and PC processor design",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-09-18",
+      "validTo": null,
+      "evidenceIds": [
+        "intel-nvidia-design"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The disclosure describes future CPU and PC chip designs. It does not establish NVIDIA GPU packaging orders from Intel."
+    },
+    {
+      "id": "nvidia-intel-equity",
+      "sourceId": "nvidia",
+      "targetId": "intel",
+      "relationshipType": "Equity investment",
+      "label": "USD 5B common equity placement",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-12-26",
+      "validTo": null,
+      "evidenceIds": [
+        "intel-nvidia-equity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Intel’s Form 8-K reports the sale closed on December 26, 2025."
+    },
+    {
       "id": "fab18-region",
       "sourceId": "tw",
       "targetId": "fab18",
@@ -2042,9 +3732,9 @@
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
       "alternateUrl": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/ar/2026-Annual-Report-Web.pdf",
       "publicationDate": "2026-02-25",
-      "accessedAt": "2026-12-01",
+      "accessedAt": "2026-12-02",
       "reportingPeriod": "FY2026 ended Jan 25, 2026",
-      "supportingExcerpt": "NVIDIA identifies TSMC and Samsung as wafer foundries, SK hynix, Micron and Samsung as memory sources, and Hon Hai as a contract manufacturer. Item 7 and Note 16 disclose customer concentration and reportable segments.",
+      "supportingExcerpt": "NVIDIA identifies TSMC and Samsung as wafer foundries, SK hynix, Micron and Samsung as memory sources, and Hon Hai, Wistron and Fabrinet as assembly, testing and packaging contractors. Item 7 and Note 16 disclose customer concentration and reportable segments.",
       "evidenceType": "filing"
     },
     {
@@ -2240,9 +3930,486 @@
       "reportingPeriod": "MI300X launch listed as December 2023",
       "supportingExcerpt": "AMD lists the Instinct MI300X with TSMC 5 nm and 6 nm FinFET lithography.",
       "evidenceType": "official reference"
+    },
+    {
+      "id": "tsmc-3dfabric",
+      "publisher": "TSMC",
+      "documentTitle": "3DFabric Alliance and CoWoS disclosures",
+      "sourceUrl": "https://pr.tsmc.com/english/news/2968",
+      "publicationDate": "2022-10-27",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "2022 alliance announcement and existing technology use",
+      "supportingExcerpt": "In TSMC’s announcement, NVIDIA confirms use of TSMC CoWoS over several GPU generations and Advantest describes its longstanding chip-test work with TSMC. No specific NVIDIA product test or package volume is assigned.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "tsmc-suppliers25",
+      "publisher": "TSMC",
+      "documentTitle": "2025 TSMC supplier forum and awards",
+      "sourceUrl": "https://pr.tsmc.com/english/news/3274",
+      "publicationDate": "2025-11-26",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "2025 supplier recognition",
+      "supportingExcerpt": "TSMC recognizes Applied Materials for development and production support and KLA for production support. No tool mix or NVIDIA line allocation is disclosed.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "tsmc-suppliers24",
+      "publisher": "TSMC",
+      "documentTitle": "2024 TSMC supplier forum and awards",
+      "sourceUrl": "https://pr.tsmc.com/english/news/3192",
+      "publicationDate": "2024-12-02",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "2024 supplier recognition",
+      "supportingExcerpt": "TSMC names Tokyo Electron for technology collaboration and production support. The award does not identify a particular process line or customer.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "lam-hynix-euv",
+      "publisher": "Lam Research",
+      "documentTitle": "SK hynix dry-resist EUV development",
+      "sourceUrl": "https://newsroom.lamresearch.com/2022-06-14-Lam-Research-Teams-Up-with-SK-hynix-to-Enhance-DRAM-Production-Cost-Efficiency-with-Breakthrough-Dry-Resist-EUV-Technology",
+      "publicationDate": "2022-06-14",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "June 2022 DRAM process development",
+      "supportingExcerpt": "Lam Research and SK hynix announced joint work on dry-resist EUV for DRAM processing. No specific HBM generation or NVIDIA allocation is established.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "hynix-nv-memory",
+      "publisher": "NVIDIA and SK hynix",
+      "documentTitle": "Multiyear memory technology partnership",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/sk-hynix-ai-factory",
+      "publicationDate": "2026-06-07",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "June 2026 announced memory collaboration",
+      "supportingExcerpt": "NVIDIA and SK hynix announced joint work on next-generation memory technology for AI infrastructure. The announcement does not disclose purchase allocations.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "delta-800v",
+      "publisher": "Delta Electronics",
+      "documentTitle": "Power and cooling for NVIDIA 800 VDC architecture",
+      "sourceUrl": "https://www.deltaww.com/en-US/press/40334",
+      "publicationDate": "2026-05-28",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "May 2026 disclosed architecture collaboration",
+      "supportingExcerpt": "Delta describes power, cooling and microgrid products tailored to NVIDIA’s 800 VDC architecture. It does not identify a firm purchase volume or customer-specific deployment.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "delta-thailand25",
+      "publisher": "Delta Electronics Thailand",
+      "documentTitle": "2025 annual report and consolidated financial statements",
+      "sourceUrl": "https://www.deltathailand.com/en/pdf/ir/annual-report-2025.pdf#page=288",
+      "publicationDate": null,
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Year ended December 31, 2025",
+      "supportingExcerpt": "The filing identifies Taiwan-incorporated Delta Electronics as the parent of the separate Thai listed entity.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "vertiv-800v",
+      "publisher": "Vertiv",
+      "documentTitle": "800 VDC infrastructure engineering readiness",
+      "sourceUrl": "https://investors.vertiv.com/news/news-details/2025/From-Vision-to-Readiness-Vertiv-Collaborates-with-NVIDIA-to-Advance-800-VDC-Platform-Designs-to-Power-the-Next-Generation-of-AI-Factories/default.aspx",
+      "publicationDate": "2025-10-13",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "October 2025 engineering milestone",
+      "supportingExcerpt": "Vertiv describes design work with NVIDIA on scalable 800 VDC infrastructure. The announcement reports engineering progress rather than completed supply.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "rubin-production",
+      "publisher": "NVIDIA",
+      "documentTitle": "Vera Rubin production ramp and named system partners",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory",
+      "publicationDate": "2026-05-31",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "May 2026 production-ramp announcement",
+      "supportingExcerpt": "NVIDIA names Dell, Supermicro, Foxconn, Quanta Cloud Technology, Wistron and Wiwynn among companies in the Vera Rubin production ramp. This does not establish bilateral orders or supplier allocations.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "dell-coreweave-rubin",
+      "publisher": "Dell Technologies",
+      "documentTitle": "Dell ships Vera Rubin systems to CoreWeave",
+      "sourceUrl": "https://www.dell.com/en-us/blog/dell-first-to-ship-systems-built-on-nvidia-vera-rubin-platform-to-coreweave/",
+      "publicationDate": "2026-06-01",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "June 2026 shipment announcement",
+      "supportingExcerpt": "Dell reports its initial shipments of systems built on Vera Rubin to CoreWeave. The disclosure does not quantify deliveries or announce general availability.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "wiwynn-26q3",
+      "publisher": "Wiwynn",
+      "documentTitle": "Wiwynn third-quarter 2026 consolidated financial statements",
+      "sourceUrl": "https://www.wiwynn.com/hubfs/Investors/Financial_Report/Wiwynn_2026Q3_Financial.pdf#page=55",
+      "publicationDate": null,
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Quarter ended September 30, 2026",
+      "supportingExcerpt": "Wiwynn identifies Wistron as its parent and ultimate controlling party, holding 33.71% of outstanding shares as of September 30, 2026.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "meta-nvidia-infrastructure",
+      "publisher": "NVIDIA",
+      "documentTitle": "Meta multiyear AI infrastructure partnership",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/meta-builds-ai-infrastructure-with-nvidia/",
+      "publicationDate": "2026-02-17",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "February 2026 current programs and expansion plans",
+      "supportingExcerpt": "The release describes Grace CPU adoption, Spectrum-X networking and Meta’s adoption of Confidential Computing. It separately announces planned large-scale Blackwell and Rubin deployment.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "spacex-26q3",
+      "publisher": "SpaceX · SEC EDGAR",
+      "documentTitle": "SpaceX Form 10-Q for September 2026",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+      "publicationDate": "2026-10-22",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Quarter ended September 30, 2026",
+      "supportingExcerpt": "Space Exploration Technologies Corp. identifies its Class A common stock under ticker SPCX.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "fabrinet26",
+      "publisher": "Fabrinet · SEC EDGAR",
+      "documentTitle": "Fabrinet Form 10-K FY2026",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/fn-20260626.htm",
+      "publicationDate": "2026-08-18",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "FY2026 and FY2025 customer concentration",
+      "supportingExcerpt": "Fabrinet attributes 16.3% of its own FY2026 revenue to NVIDIA. The corresponding FY2025 share was 27.6%. See Item 1A.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "micron-rubin",
+      "publisher": "Micron",
+      "documentTitle": "Micron volume shipments of HBM4 for NVIDIA Vera Rubin",
+      "sourceUrl": "https://micron.gcs-web.com/news-releases/news-release-details/micron-high-volume-production-hbm4-designed-nvidia-vera-rubin",
+      "publicationDate": "2026-03-16",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Calendar Q1 2026 volume shipments",
+      "supportingExcerpt": "Micron reports that it began volume shipments of 36 GB 12-high HBM4 designed for Vera Rubin. The release does not provide NVIDIA-specific volume or supplier share.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "hynix-asml",
+      "publisher": "SK hynix",
+      "documentTitle": "SK hynix introduces High NA EUV at M16",
+      "sourceUrl": "https://news.skhynix.com/en/sk-hynix-introduces-industrys-first-commercial-high-na-euv/",
+      "publicationDate": "2025-09-03",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Equipment installation at Icheon M16",
+      "supportingExcerpt": "SK hynix confirms assembly of an ASML EXE:5200B High NA EUV system at M16 in Icheon, South Korea, for advanced DRAM production. The announcement does not tie output to a specific NVIDIA product.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "amkor-tsmc-az",
+      "publisher": "TSMC and Amkor",
+      "documentTitle": "Arizona advanced packaging memorandum",
+      "sourceUrl": "https://pr.tsmc.com/english/news/3174",
+      "publicationDate": "2024-10-04",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Joint announcement of memorandum of understanding",
+      "supportingExcerpt": "Under the Arizona memorandum, TSMC expects to contract turnkey packaging and testing from Amkor at its planned Peoria site. The release identifies possible InFO and CoWoS technologies without customer allocations or proof of production.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "coherent-optics",
+      "publisher": "NVIDIA and Coherent",
+      "documentTitle": "Advanced optics strategic agreement",
+      "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Coherent-Announce-Strategic-Partnership-to-Develop-Optics-Technology-to-Scale-Next-Generation-Data-Center-Architecture/default.aspx",
+      "publicationDate": "2026-03-02",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Multiyear optics capacity agreement",
+      "supportingExcerpt": "The parties announced a nonexclusive multiyear agreement with a multibillion-dollar purchase commitment and future access and capacity rights for advanced laser and optical networking products.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "coherent-equity",
+      "publisher": "Coherent · SEC EDGAR",
+      "documentTitle": "Coherent FY2026 Form 10-K on equity",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+      "publicationDate": "2026-08-14",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "FY2026, March 2 securities purchase agreement",
+      "supportingExcerpt": "Coherent reports issuing and selling common stock to NVIDIA for aggregate gross proceeds of approximately USD 2 billion.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "lumentum-optics",
+      "publisher": "NVIDIA and Lumentum",
+      "documentTitle": "Advanced laser strategic agreement",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology",
+      "publicationDate": "2026-03-02",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Multiyear optics capacity agreement",
+      "supportingExcerpt": "The nonexclusive agreement includes a multibillion-dollar NVIDIA purchase commitment and future capacity rights for advanced laser components. The release does not report completed product deliveries.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "lumentum-equity",
+      "publisher": "Lumentum · SEC EDGAR",
+      "documentTitle": "Lumentum Form 10-K FY2026",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
+      "publicationDate": "2026-08-17",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "FY2026, March 2 securities issuance",
+      "supportingExcerpt": "Lumentum reports that it issued and sold convertible preferred stock to NVIDIA for USD 2 billion.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "corning-optics",
+      "publisher": "Corning and NVIDIA",
+      "documentTitle": "U.S. optical connectivity manufacturing partnership",
+      "sourceUrl": "https://www.corning.com/worldwide/en/about-us/news-events/news-releases/2026/05/nvidia-and-corning-announce-long-term-partnership-to-strengthen-us-manufacturing-for-ai-infrastructure.html",
+      "publicationDate": "2026-05-06",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Multiyear partnership announcement",
+      "supportingExcerpt": "The parties disclosed a long-term optical connectivity partnership tied to expanding U.S. production capacity for AI infrastructure. Announced expansion targets do not measure delivered production.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "coreweave-order",
+      "publisher": "CoreWeave · SEC EDGAR",
+      "documentTitle": "CoreWeave Form 8-K on NVIDIA capacity order",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+      "publicationDate": "2025-09-15",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "September 9, 2025 order form",
+      "supportingExcerpt": "CoreWeave names NVIDIA as a GPU supplier and reports a new order with an initial USD 6.3 billion value. The order specifies NVIDIA purchases of qualifying residual capacity through 2032 subject to its terms.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "coreweave-strategy",
+      "publisher": "NVIDIA and CoreWeave",
+      "documentTitle": "CoreWeave collaboration and Class A investment",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories",
+      "publicationDate": "2026-01-26",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "January 2026 investment and 2030 objective",
+      "supportingExcerpt": "NVIDIA disclosed a USD 2 billion investment in CoreWeave Class A shares and a collaboration to help CoreWeave pursue more than 5 GW of capacity by 2030. The gigawatt figure is a target.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "iren26",
+      "publisher": "IREN · SEC EDGAR",
+      "documentTitle": "IREN Form 10-K FY2026",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+      "publicationDate": "2026-08-27",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "FY2026 and subsequent delivery update",
+      "supportingExcerpt": "IREN discloses a Microsoft agreement worth approximately USD 9.7 billion through 2031, with first tranche Horizon 1 accepted in August 2026. It also discloses a separate five-year NVIDIA services agreement worth approximately USD 3.4 billion.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "iren-nvidia-cloud",
+      "publisher": "IREN",
+      "documentTitle": "IREN cloud services agreement with NVIDIA",
+      "sourceUrl": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-secures-34bn-ai-cloud-contract-nvidia",
+      "publicationDate": "2026-05-07",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Five-year GPU cloud service contract",
+      "supportingExcerpt": "IREN announced a five-year agreement to provide NVIDIA GPU cloud services for internal AI and research workloads. Approximately USD 3.4 billion refers to overall contract value.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "iren-strategy",
+      "publisher": "NVIDIA and IREN",
+      "documentTitle": "Strategic partnership for up to 5 GW of AI infrastructure",
+      "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-IREN-Announce-Strategic-Partnership-to-Accelerate-Deployment-of-up-to-5-Gigawatts-of-AI-Infrastructure/default.aspx",
+      "publicationDate": "2026-05-07",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "May 2026 strategic partnership",
+      "supportingExcerpt": "The parties announced a partnership aimed at enabling up to 5 GW of NVIDIA infrastructure. The announcement also describes a conditional NVIDIA right to purchase IREN shares.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "openai-nv-loi",
+      "publisher": "OpenAI and NVIDIA",
+      "documentTitle": "AI infrastructure letter of intent",
+      "sourceUrl": "https://openai.com/index/openai-nvidia-systems-partnership/",
+      "publicationDate": "2025-09-22",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "September 2025 letter of intent",
+      "supportingExcerpt": "The letter announced a goal of at least 10 GW and an NVIDIA intention to invest up to USD 100 billion as capacity was deployed. These figures described the letter’s intentions at publication.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "openai-nv-rubin",
+      "publisher": "OpenAI",
+      "documentTitle": "OpenAI February 2026 infrastructure update",
+      "sourceUrl": "https://openai.com/index/scaling-ai-for-everyone/",
+      "publicationDate": "2026-02-27",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "February 2026 infrastructure announcement",
+      "supportingExcerpt": "OpenAI describes plans for 3 GW of inference and 2 GW of training on Vera Rubin, and reports Hopper and Blackwell systems already in operation across Microsoft, OCI and CoreWeave.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "nvidia-q3fy27",
+      "publisher": "NVIDIA",
+      "documentTitle": "NVIDIA third-quarter FY2027 results",
+      "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+      "publicationDate": "2026-11-17",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Quarter ended October 25, 2026",
+      "supportingExcerpt": "NVIDIA reported USD 115.844 billion in quarterly revenue, up 103% year over year, and USD 107.6 billion of Data Center revenue, up 110%.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "nvidia-q3fy27-cfo",
+      "publisher": "NVIDIA · SEC EDGAR",
+      "documentTitle": "NVIDIA Q3 FY2027 CFO commentary",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+      "publicationDate": "2026-11-17",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Quarter ended October 25, 2026",
+      "supportingExcerpt": "NVIDIA reports phase-based credit support for approximately 4.25 GW across nine PORTS-Pike buildings in Ohio under 20-year OpenAI leases, subject to limited exceptions. Maximum NVIDIA exposure is USD 105 billion. The CFO reported no payments under its guarantees as of the commentary.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "anthropic-azure",
+      "publisher": "Microsoft, NVIDIA and Anthropic",
+      "documentTitle": "Azure compute and strategic partnerships",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/",
+      "publicationDate": "2025-11-18",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "November 2025 capacity and investment commitments",
+      "supportingExcerpt": "Anthropic committed to purchase USD 30 billion of Azure capacity and to contract for up to 1 GW of additional capacity. NVIDIA and Microsoft announced investment commitments of up to USD 10 billion and USD 5 billion, respectively.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "anthropic-spacex",
+      "publisher": "Anthropic",
+      "documentTitle": "Colossus 1 compute agreement",
+      "sourceUrl": "https://www.anthropic.com/news/higher-limits-spacex",
+      "publicationDate": "2026-05-06",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "May 2026 signed compute agreement",
+      "supportingExcerpt": "Anthropic announced a signed agreement for Colossus 1 compute access, expected to provide over 300 MW and access to more than 220,000 NVIDIA GPUs within the month.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "spacexai-vera",
+      "publisher": "NVIDIA",
+      "documentTitle": "SpaceXAI Vera CPU deployment plan",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale",
+      "publicationDate": "2026-08-24",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "August 2026 deployment announcement",
+      "supportingExcerpt": "NVIDIA announced that SpaceXAI plans to deploy Vera CPUs for AI workloads and expand its Grok infrastructure on Vera Rubin.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "marvell-nvlink",
+      "publisher": "NVIDIA and Marvell",
+      "documentTitle": "NVLink Fusion strategic partnership",
+      "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-AI-Ecosystem-Expands-as-Marvell-Joins-Forces-Through-NVLink-Fusion/",
+      "publicationDate": "2026-03-31",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "March 2026 strategic announcement",
+      "supportingExcerpt": "NVIDIA and Marvell disclosed collaboration around NVLink Fusion and AI factory connectivity. NVIDIA separately stated it had invested USD 2 billion in Marvell.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "intel-nvidia-design",
+      "publisher": "NVIDIA and Intel",
+      "documentTitle": "AI infrastructure and PC joint design",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-and-intel-to-develop-ai-infrastructure-and-personal-computing-products",
+      "publicationDate": "2025-09-18",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "September 2025 announced joint product plans",
+      "supportingExcerpt": "The companies announced future custom x86 CPUs for NVIDIA data-center platforms and Intel PC processors incorporating NVIDIA GPU chiplets. The release does not establish packaging orders.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "intel-nvidia-equity",
+      "publisher": "Intel · SEC EDGAR",
+      "documentTitle": "Intel Form 8-K on NVIDIA equity placement",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000204/intc-20251226.htm",
+      "publicationDate": "2025-12-29",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "December 26, 2025 securities sale",
+      "supportingExcerpt": "Intel reports closing the sale of common shares to NVIDIA for aggregate gross proceeds of USD 5 billion.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "oracle-gb200",
+      "publisher": "Oracle",
+      "documentTitle": "OCI GB200 general availability",
+      "sourceUrl": "https://www.oracle.com/news/announcement/oracle-and-nvidia-help-enterprises-and-developers-accelerate-ai-innovation-2025-06-12/",
+      "publicationDate": "2025-06-12",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "June 2025 cloud general availability",
+      "supportingExcerpt": "Oracle reports general availability of OCI Compute bare-metal instances powered by NVIDIA GB200 NVL72. The release does not disclose revenue exposure.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "nebius-gb200",
+      "publisher": "Nebius",
+      "documentTitle": "Nebius GB200 cloud general availability",
+      "sourceUrl": "https://nebius.com/newsroom/nebius-delivers-first-nvidia-blackwell-general-availability-in-europe-brings-nvidia-ai-enterprise-to-nebius-ai-cloud",
+      "publicationDate": "2025-06-11",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "June 2025 cloud general availability",
+      "supportingExcerpt": "Nebius reports general availability of GB200 capacity for customers in Europe. The release does not disclose revenue exposure.",
+      "evidenceType": "announcement"
     }
   ],
   "events": [
+    {
+      "id": "nvidia-q3fy27-results",
+      "date": "2026-11-17",
+      "title": "NVIDIA reports Q3 FY2027 results",
+      "detail": "Quarterly revenue was USD 115.844 billion, including USD 107.6 billion in Data Center revenue. The quarter ended October 25, 2026.",
+      "regionId": null,
+      "nodeIds": [
+        "nvidia"
+      ],
+      "evidenceId": "nvidia-q3fy27"
+    },
+    {
+      "id": "sb-energy-credit-disclosure",
+      "date": "2026-11-17",
+      "title": "NVIDIA details PORTS-Pike guarantees",
+      "detail": "The CFO commentary describes up to USD 105 billion in contingent credit support for approximately 4.25 GW across nine buildings. The guarantees phase in as buildings become ready.",
+      "regionId": "us",
+      "nodeIds": [
+        "nvidia",
+        "sb-energy",
+        "openai"
+      ],
+      "evidenceId": "nvidia-q3fy27-cfo"
+    },
+    {
+      "id": "micron-rubin-hbm4",
+      "date": "2026-03-16",
+      "title": "Micron reports Vera Rubin HBM4 shipments",
+      "detail": "Micron confirmed it began volume shipments of 36 GB 12-high HBM4 designed for Vera Rubin during calendar Q1 2026.",
+      "regionId": null,
+      "nodeIds": [
+        "nvidia",
+        "micron"
+      ],
+      "evidenceId": "micron-rubin"
+    },
+    {
+      "id": "coreweave-order-disclosure",
+      "date": "2025-09-15",
+      "title": "CoreWeave discloses NVIDIA capacity order",
+      "detail": "CoreWeave filed an initial USD 6.3 billion order covering qualifying residual computing capacity through 2032, subject to contract terms.",
+      "regionId": null,
+      "nodeIds": [
+        "nvidia",
+        "coreweave"
+      ],
+      "evidenceId": "coreweave-order"
+    },
     {
       "id": "h20",
       "date": "2025-04-09",
