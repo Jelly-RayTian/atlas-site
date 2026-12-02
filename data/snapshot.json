@@ -545,7 +545,8 @@
       "description": "Discloses NVIDIA as a GPU supplier, customer for qualifying residual compute capacity and investor.",
       "sourceIds": [
         "coreweave-order",
-        "coreweave-strategy"
+        "coreweave-strategy",
+        "coreweave-openai-contracts"
       ],
       "kind": "company",
       "legalName": "CoreWeave, Inc.",
@@ -585,7 +586,10 @@
       "sourceIds": [
         "openai-nv-loi",
         "openai-nv-rubin",
-        "nvidia-q3fy27-cfo"
+        "nvidia-q3fy27-cfo",
+        "openai-intercom",
+        "openai-monthly-revenue",
+        "openai-confidential-s1"
       ],
       "kind": "company",
       "legalName": "OpenAI Group PBC",
@@ -3146,6 +3150,98 @@
       "note": "The disclosure describes plans to expand U.S. optics manufacturing capacity."
     },
     {
+      "id": "coreweave-openai-usage",
+      "sourceId": "coreweave",
+      "targetId": "openai",
+      "relationshipType": "Cloud deployment",
+      "label": "OpenAI workloads on NVIDIA systems",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "openai-nv-rubin"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "OpenAI describes NVIDIA systems in operation across these providers. This disclosure does not allocate hardware, workloads or capacity by provider."
+    },
+    {
+      "id": "microsoft-openai-usage",
+      "sourceId": "microsoft",
+      "targetId": "openai",
+      "relationshipType": "Cloud deployment",
+      "label": "OpenAI workloads on NVIDIA systems",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "openai-nv-rubin"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "OpenAI describes NVIDIA systems in operation across these providers. This disclosure does not allocate hardware, workloads or capacity by provider."
+    },
+    {
+      "id": "oracle-openai-usage",
+      "sourceId": "oracle",
+      "targetId": "openai",
+      "relationshipType": "Cloud deployment",
+      "label": "OpenAI workloads on NVIDIA systems",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": null,
+      "validTo": null,
+      "evidenceIds": [
+        "openai-nv-rubin"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "OpenAI describes NVIDIA systems in operation across these providers. This disclosure does not allocate hardware, workloads or capacity by provider."
+    },
+    {
+      "id": "coreweave-openai-cloud",
+      "sourceId": "coreweave",
+      "targetId": "openai",
+      "relationshipType": "Capacity agreement",
+      "label": "Cloud infrastructure agreements",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-09-25",
+      "validTo": null,
+      "evidenceIds": [
+        "coreweave-openai-contracts"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "CoreWeave disclosed up to approximately USD 22.4 billion in aggregate contract value after the September 2025 expansion. This is the announced ceiling at that date."
+    },
+    {
       "id": "coreweave-nvidia-capacity",
       "sourceId": "coreweave",
       "targetId": "nvidia",
@@ -4246,8 +4342,8 @@
       "sourceUrl": "https://openai.com/index/scaling-ai-for-everyone/",
       "publicationDate": "2026-02-27",
       "accessedAt": "2026-12-02",
-      "reportingPeriod": "February 2026 infrastructure announcement",
-      "supportingExcerpt": "OpenAI describes plans for 3 GW of inference and 2 GW of training on Vera Rubin, and reports Hopper and Blackwell systems already in operation across Microsoft, OCI and CoreWeave.",
+      "reportingPeriod": "February 2026 infrastructure and adoption announcement",
+      "supportingExcerpt": "OpenAI reports Hopper and Blackwell deployments across Microsoft, OCI and CoreWeave and describes planned Vera Rubin capacity. It also reports over 50 million consumer subscribers, over 9 million paying business users and over 900 million weekly active ChatGPT users.",
       "evidenceType": "announcement"
     },
     {
@@ -4359,6 +4455,166 @@
       "reportingPeriod": "June 2025 cloud general availability",
       "supportingExcerpt": "Nebius reports general availability of GB200 capacity for customers in Europe. The release does not disclose revenue exposure.",
       "evidenceType": "announcement"
+    },
+    {
+      "id": "coreweave-openai-contracts",
+      "publisher": "CoreWeave",
+      "documentTitle": "OpenAI cloud agreement expansion",
+      "sourceUrl": "https://investors.coreweave.com/news/news-details/2025/CoreWeave-Expands-Agreement-with-OpenAI-by-up-to-6-5B/default.aspx",
+      "publicationDate": "2025-09-25",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Agreements disclosed through September 25, 2025",
+      "supportingExcerpt": "CoreWeave disclosed an aggregate contract value of up to approximately USD 22.4 billion following the September 2025 expansion. That total included the initial contract and the May expansion.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "openai-intercom",
+      "publisher": "OpenAI",
+      "documentTitle": "Intercom Fin Voice case study",
+      "sourceUrl": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
+      "publicationDate": null,
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "2025 enterprise AI report",
+      "supportingExcerpt": "OpenAI reports that Intercom built Fin Voice using the Realtime API. The report does not disclose the customer’s payments or OpenAI revenue from that account.",
+      "evidenceType": "official reference"
+    },
+    {
+      "id": "openai-monthly-revenue",
+      "publisher": "OpenAI",
+      "documentTitle": "March 2026 company revenue disclosure",
+      "sourceUrl": "https://openai.com/index/accelerating-the-next-phase-ai/",
+      "publicationDate": "2026-03-31",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Company disclosure as of March 31, 2026",
+      "supportingExcerpt": "OpenAI said it was generating USD 2 billion in monthly revenue. The announcement gives a monthly figure and does not contain a complete income or cash-flow statement.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "openai-confidential-s1",
+      "publisher": "OpenAI",
+      "documentTitle": "Confidential draft S-1 submission",
+      "sourceUrl": "https://openai.com/index/openai-submits-confidential-s-1/",
+      "publicationDate": "2026-06-08",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "June 2026 announcement",
+      "supportingExcerpt": "OpenAI announced that it had submitted a confidential draft S-1. Its announcement does not include the underlying financial statements.",
+      "evidenceType": "announcement"
+    }
+  ],
+  "businessChains": [
+    {
+      "entityId": "openai",
+      "steps": [
+        {
+          "id": "hardware",
+          "label": "GPU supply",
+          "summary": "NVIDIA GPUs via CoreWeave",
+          "note": "CoreWeave names NVIDIA as a supplier. OpenAI reports Hopper and Blackwell systems in use across CoreWeave, Microsoft and OCI.",
+          "readings": [],
+          "gaps": [
+            "OpenAI direct GPU orders",
+            "Units delivered to OpenAI"
+          ],
+          "evidenceIds": [
+            "coreweave-order",
+            "openai-nv-rubin"
+          ]
+        },
+        {
+          "id": "compute",
+          "label": "Cloud compute",
+          "summary": {
+            "label": "CoreWeave contracts",
+            "value": 22400,
+            "unit": "USD millions",
+            "qualifier": "Up to",
+            "asOf": "2025-09-25",
+            "evidenceId": "coreweave-openai-contracts"
+          },
+          "note": "September 2025 contract ceiling. NVIDIA’s separate PORTS-Pike guarantee is contingent.",
+          "readings": [],
+          "gaps": [
+            "Delivery value",
+            "Recognized revenue",
+            "Cash paid"
+          ],
+          "evidenceIds": [
+            "coreweave-openai-contracts",
+            "nvidia-q3fy27-cfo"
+          ]
+        },
+        {
+          "id": "distribution",
+          "label": "API customers",
+          "summary": "Intercom uses the Realtime API",
+          "note": "OpenAI’s 2025 enterprise report documents the use of its Realtime API in Intercom’s Fin Voice.",
+          "readings": [],
+          "gaps": [
+            "Intercom API spend"
+          ],
+          "evidenceIds": [
+            "openai-intercom"
+          ]
+        },
+        {
+          "id": "subscriptions",
+          "label": "Subscriptions",
+          "summary": {
+            "label": "Consumer subscribers",
+            "value": 50,
+            "unit": "Millions of people",
+            "qualifier": "More than",
+            "asOf": "2026-02-27",
+            "evidenceId": "openai-nv-rubin"
+          },
+          "note": "OpenAI reported consumer subscriptions separately from paying business users and weekly audience.",
+          "readings": [
+            {
+              "label": "Paying business users",
+              "value": 9,
+              "unit": "Millions of people",
+              "qualifier": "More than",
+              "asOf": "2026-02-27",
+              "evidenceId": "openai-nv-rubin"
+            },
+            {
+              "label": "Weekly active ChatGPT users",
+              "value": 900,
+              "unit": "Millions of people",
+              "qualifier": "More than",
+              "asOf": "2026-02-27",
+              "evidenceId": "openai-nv-rubin"
+            }
+          ],
+          "gaps": [],
+          "evidenceIds": [
+            "openai-nv-rubin"
+          ]
+        },
+        {
+          "id": "financials",
+          "label": "Financial results",
+          "summary": "Net loss unverified",
+          "note": "OpenAI later reported a confidential draft S-1 submission. Atlas has no primary filing for net loss or operating cash flow.",
+          "readings": [
+            {
+              "label": "Company-reported monthly revenue",
+              "value": 2000,
+              "unit": "USD millions per month",
+              "asOf": "2026-03-31",
+              "evidenceId": "openai-monthly-revenue"
+            }
+          ],
+          "gaps": [
+            "Net income / loss",
+            "Operating cash flow"
+          ],
+          "evidenceIds": [
+            "openai-monthly-revenue",
+            "openai-confidential-s1"
+          ]
+        }
+      ]
     }
   ],
   "events": [
