@@ -589,7 +589,8 @@
         "nvidia-q3fy27-cfo",
         "openai-intercom",
         "openai-monthly-revenue",
-        "openai-confidential-s1"
+        "openai-confidential-s1",
+        "openai-arr-history"
       ],
       "kind": "company",
       "legalName": "OpenAI Group PBC",
@@ -4354,7 +4355,7 @@
       "publicationDate": "2026-11-17",
       "accessedAt": "2026-12-02",
       "reportingPeriod": "Quarter ended October 25, 2026",
-      "supportingExcerpt": "NVIDIA reported USD 115.844 billion in quarterly revenue, up 103% year over year, and USD 107.6 billion of Data Center revenue, up 110%.",
+      "supportingExcerpt": "NVIDIA reported USD 115.844 billion in quarterly revenue versus USD 57.006 billion in Q3 FY2026, up 103% year over year, and USD 107.6 billion of Data Center revenue, up 110%.",
       "evidenceType": "announcement"
     },
     {
@@ -4457,6 +4458,17 @@
       "evidenceType": "announcement"
     },
     {
+      "id": "openai-arr-history",
+      "publisher": "OpenAI · CFO",
+      "documentTitle": "OpenAI historical annual recurring revenue",
+      "sourceUrl": "https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/",
+      "publicationDate": "2026-01-18",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "2023–2025 company-reported ARR",
+      "supportingExcerpt": "OpenAI CFO Sarah Friar reported annual recurring revenue of USD 2 billion in 2023, USD 6 billion in 2024 and more than USD 20 billion in 2025. ARR is distinct from recognized annual revenue.",
+      "evidenceType": "official reference"
+    },
+    {
       "id": "coreweave-openai-contracts",
       "publisher": "CoreWeave",
       "documentTitle": "OpenAI cloud agreement expansion",
@@ -4464,7 +4476,7 @@
       "publicationDate": "2025-09-25",
       "accessedAt": "2026-12-02",
       "reportingPeriod": "Agreements disclosed through September 25, 2025",
-      "supportingExcerpt": "CoreWeave disclosed an aggregate contract value of up to approximately USD 22.4 billion following the September 2025 expansion. That total included the initial contract and the May expansion.",
+      "supportingExcerpt": "CoreWeave disclosed an aggregate contract value of up to approximately USD 22.4 billion following the September 2025 expansion. That total included an initial ceiling of USD 11.9 billion and a May expansion of up to USD 4 billion.",
       "evidenceType": "announcement"
     },
     {
@@ -4615,6 +4627,91 @@
           ]
         }
       ]
+    }
+  ],
+  "disclosureCharts": [
+    {
+      "id": "openai-arr",
+      "entityId": "openai",
+      "title": "Annual recurring revenue",
+      "unit": "USD millions",
+      "basis": "Company-reported ARR · USD",
+      "points": [
+        {
+          "period": "2023",
+          "value": 2000
+        },
+        {
+          "period": "2024",
+          "value": 6000
+        },
+        {
+          "period": "2025",
+          "value": 20000,
+          "qualifier": "Lower bound"
+        }
+      ],
+      "evidenceId": "openai-arr-history"
+    },
+    {
+      "id": "coreweave-openai-ceilings",
+      "entityId": "openai",
+      "stepId": "compute",
+      "title": "CoreWeave contract ceilings",
+      "unit": "USD millions",
+      "basis": "Cumulative announced ceilings · USD",
+      "points": [
+        {
+          "period": "Mar 2025",
+          "value": 11900
+        },
+        {
+          "period": "May 2025",
+          "value": 15900
+        },
+        {
+          "period": "Sep 2025",
+          "value": 22400,
+          "qualifier": "Approximate"
+        }
+      ],
+      "evidenceId": "coreweave-openai-contracts"
+    },
+    {
+      "id": "nvidia-quarterly-revenue",
+      "entityId": "nvidia",
+      "title": "Third-quarter revenue",
+      "unit": "USD millions",
+      "basis": "Consolidated quarterly revenue · USD",
+      "points": [
+        {
+          "period": "Q3 FY2026",
+          "value": 57006
+        },
+        {
+          "period": "Q3 FY2027",
+          "value": 115844
+        }
+      ],
+      "evidenceId": "nvidia-q3fy27"
+    },
+    {
+      "id": "fabrinet-nvidia-exposure",
+      "entityId": "fabrinet",
+      "title": "NVIDIA share of revenue",
+      "unit": "Revenue share",
+      "basis": "Share of Fabrinet consolidated revenue",
+      "points": [
+        {
+          "period": "FY2025",
+          "value": 0.276
+        },
+        {
+          "period": "FY2026",
+          "value": 0.163
+        }
+      ],
+      "evidenceId": "fabrinet26"
     }
   ],
   "events": [
