@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "entityId": "nvidia",
+      "publisher": "NVIDIA",
+      "checkedAt": "2026-12-03T02:13:58Z",
+      "articles": [
+        {
+          "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+          "date": "2026-12-02",
+          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+        },
+        {
+          "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+          "date": "2026-12-02",
+          "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/"
+        },
+        {
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "date": "2026-12-02",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+        },
+        {
+          "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+        },
+        {
+          "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+        },
+        {
+          "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+        },
+        {
+          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        },
+        {
+          "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+        },
+        {
+          "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+        },
+        {
+          "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
+        },
+        {
+          "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+        },
+        {
+          "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+          "date": "2026-12-01",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+        }
+      ]
+    },
+    {
+      "entityId": "apple",
+      "publisher": "Apple",
+      "checkedAt": "2026-12-03T02:13:59Z",
+      "articles": [
+        {
+          "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+          "date": "2026-11-30",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/"
+        },
+        {
+          "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+          "date": "2026-11-30",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/"
+        },
+        {
+          "title": "Apple partnerships expand access to news content in Siri AI responses",
+          "date": "2026-11-30",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "title": "Apple unveils all-new (RED) collection of products",
+          "date": "2026-11-30",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/"
+        },
+        {
+          "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
+          "date": "2026-11-19",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/"
+        },
+        {
+          "title": "Meet the 2026 App Store Award finalists",
+          "date": "2026-11-18",
+          "url": "https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/"
+        },
+        {
+          "title": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
+          "date": "2026-11-17",
+          "url": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/"
+        },
+        {
+          "title": "Apple Podcasts names Baby, this is Keke Palmer the 2026 Show of the Year",
+          "date": "2026-11-17",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/"
+        },
+        {
+          "title": "Apple launches research study to explore the use of AI for health",
+          "date": "2026-11-16",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/"
+        },
+        {
+          "title": "Apple HomeView available today",
+          "date": "2026-11-13",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/"
+        },
+        {
+          "title": "Apple TV introduces new Sign Language interpretation feature",
+          "date": "2026-11-10",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-tv-introduces-new-sign-language-interpretation-feature/"
+        },
+        {
+          "title": "Football Manager and other hit franchises headline Apple Arcade’s holiday lineup",
+          "date": "2026-11-10",
+          "url": "https://www.apple.com/newsroom/2026/11/football-manager-and-other-hit-franchises-headline-apple-arcades-holiday-lineup/"
+        }
+      ]
+    },
+    {
+      "entityId": "openai",
+      "publisher": "OpenAI",
+      "checkedAt": "2026-12-03T02:13:59Z",
+      "articles": [
+        {
+          "title": "The demand for frontier intelligence",
+          "date": "2026-12-02",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        },
+        {
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "date": "2026-12-02",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "date": "2026-12-02",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+        },
+        {
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "date": "2026-12-02",
+          "url": "https://openai.com/business/customer-stories/godaddy"
+        },
+        {
+          "title": "Momentic builds software tests that adapt as products change",
+          "date": "2026-12-02",
+          "url": "https://openai.com/business/customer-stories/momentic"
+        },
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "date": "2026-12-02",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "date": "2026-12-01",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        },
+        {
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "date": "2026-11-30",
+          "url": "https://openai.com/business/customer-stories/netomi-2026"
+        },
+        {
+          "title": "People must remain in control of the future",
+          "date": "2026-11-30",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+          "date": "2026-11-30",
+          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+        },
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "date": "2026-11-24",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+        },
+        {
+          "title": "Searching for distant planets with Astra",
+          "date": "2026-11-24",
+          "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
+        }
+      ]
+    },
+    {
+      "entityId": "tsmc",
+      "publisher": "Taiwan Stock Exchange",
+      "checkedAt": "2026-12-03T02:14:01Z",
+      "articles": [],
+      "monthlyRevenue": {
+        "period": "2026-10",
+        "amountTwd": 586890319000,
+        "changeYoYPercent": 59.71,
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+      }
+    }
+  ]
+}

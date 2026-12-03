@@ -1,0 +1,29 @@
+name: Refresh official announcements
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlas-publisher-feeds
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch official feeds
+        run: python3 .github/scripts/update_disclosures.py
+      - name: Publish announcements
+        run: |
+          git add data/disclosures.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=Jelly-RayTian -c user.email=285009427+Jelly-RayTian@users.noreply.github.com commit -m 'Refresh official announcements'
+          git pull --rebase origin main
+          git push origin HEAD:main
