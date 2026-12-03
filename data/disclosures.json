@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-03T02:13:58Z",
+      "checkedAt": "2026-12-03T02:16:14Z",
       "articles": [
         {
           "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-03T02:13:59Z",
+      "checkedAt": "2026-12-03T02:16:15Z",
       "articles": [
         {
           "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
@@ -138,7 +138,7 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-03T02:13:59Z",
+      "checkedAt": "2026-12-03T02:16:15Z",
       "articles": [
         {
           "title": "The demand for frontier intelligence",
@@ -205,7 +205,7 @@
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-03T02:14:01Z",
+      "checkedAt": "2026-12-03T02:16:17Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
