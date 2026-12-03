@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "snapshotDate": "2026-12-02",
   "nodes": [
     {
@@ -10,7 +10,8 @@
         "nv26",
         "nv25",
         "blackwell",
-        "nvidia-q3fy27"
+        "nvidia-q3fy27",
+        "nvidia-segment-results"
       ],
       "kind": "company",
       "legalName": "NVIDIA Corporation",
@@ -37,7 +38,21 @@
               "amountMillions": 22459
             }
           ],
-          "evidenceId": "nv26"
+          "evidenceId": "nv26",
+          "operatingIncome": {
+            "consolidatedMillions": 130387,
+            "segments": [
+              {
+                "label": "Compute & Networking",
+                "amountMillions": 130141
+              },
+              {
+                "label": "Graphics",
+                "amountMillions": 9156
+              }
+            ],
+            "evidenceId": "nvidia-segment-results"
+          }
         },
         {
           "label": "FY2025",
@@ -55,7 +70,21 @@
               "amountMillions": 14304
             }
           ],
-          "evidenceId": "nv25"
+          "evidenceId": "nv25",
+          "operatingIncome": {
+            "consolidatedMillions": 81453,
+            "segments": [
+              {
+                "label": "Compute & Networking",
+                "amountMillions": 82875
+              },
+              {
+                "label": "Graphics",
+                "amountMillions": 5085
+              }
+            ],
+            "evidenceId": "nvidia-segment-results"
+          }
         }
       ],
       "coverage": "Core profile"
@@ -427,11 +456,12 @@
     {
       "id": "amkor",
       "displayName": "Amkor",
-      "description": "Disclosed Apple packaging partner. Peoria program details are forward-looking as disclosed.",
+      "description": "Disclosed packaging partner of Apple and NVIDIA. The NVIDIA capacity agreements cover Arizona and South Korea.",
       "sourceIds": [
         "amkor",
         "amp",
-        "amkor-tsmc-az"
+        "amkor-tsmc-az",
+        "amkor-nvidia-expansion"
       ],
       "kind": "company",
       "legalName": "Amkor Technology, Inc.",
@@ -967,6 +997,189 @@
       "industry": "Technology and AI infrastructure",
       "logo": "META",
       "website": "https://www.meta.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "ibiden",
+      "displayName": "Ibiden",
+      "description": "NVIDIA disclosed a reservation advance for Ibiden’s Ono substrate plant expansion.",
+      "sourceIds": [
+        "nvidia-october-capacity",
+        "ibiden-ono-cell8"
+      ],
+      "kind": "company",
+      "legalName": "IBIDEN Co., Ltd.",
+      "ticker": "4062",
+      "exchange": "TSE",
+      "country": "Japan",
+      "industry": "IC package substrates",
+      "logo": "IB",
+      "website": "https://www.ibiden.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "unimicron",
+      "displayName": "Unimicron",
+      "description": "NVIDIA and Unimicron disclosed a reservation agreement supporting the KF substrate site expansion.",
+      "sourceIds": [
+        "nvidia-october-capacity"
+      ],
+      "kind": "company",
+      "legalName": "Unimicron Technology Corporation",
+      "ticker": "3037",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "industry": "IC package substrates",
+      "logo": "UN",
+      "website": "https://www.unimicron.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "kinsus",
+      "displayName": "Kinsus",
+      "description": "Kinsus and NVIDIA announced an expansion for NVIDIA-dedicated ABF substrate capacity at the Youth campus in Taoyuan.",
+      "sourceIds": [
+        "nvidia-november-capacity"
+      ],
+      "kind": "company",
+      "legalName": "Kinsus Interconnect Technology Corp.",
+      "ticker": "3189",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "industry": "IC package substrates",
+      "logo": "KI",
+      "website": "https://www.kinsus.com.tw",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "samsung-electromechanics",
+      "displayName": "Samsung Electro-Mechanics",
+      "description": "Separate listed company from Samsung Electronics. Its NVIDIA substrate collaboration covers facilities in South Korea.",
+      "sourceIds": [
+        "nvidia-october-capacity",
+        "nvidia-november-capacity"
+      ],
+      "kind": "company",
+      "legalName": "Samsung Electro-Mechanics Co., Ltd.",
+      "ticker": "009150",
+      "exchange": "KRX",
+      "country": "South Korea",
+      "industry": "IC package substrates",
+      "logo": "SEM",
+      "website": "https://www.samsungsem.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "kyec",
+      "displayName": "KYEC",
+      "description": "NVIDIA disclosed a USD 1.1 billion reservation advance for new U.S. testing facilities and equipment.",
+      "sourceIds": [
+        "nvidia-october-capacity"
+      ],
+      "kind": "company",
+      "legalName": "King Yuan Electronics Co., Ltd.",
+      "ticker": "2449",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "industry": "Semiconductor test",
+      "logo": "KY",
+      "website": "https://www.kyec.com.tw",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "spil",
+      "displayName": "SPIL",
+      "description": "Siliconware Precision Industries has separate NVIDIA expansion programs for advanced packaging and optical engines.",
+      "sourceIds": [
+        "nvidia-october-capacity",
+        "nvidia-november-capacity"
+      ],
+      "kind": "company",
+      "legalName": "Siliconware Precision Industries Co., Ltd.",
+      "ticker": "",
+      "exchange": "",
+      "country": "Taiwan",
+      "industry": "Packaging and optical engines",
+      "logo": "SP",
+      "website": "https://www.spilglobal.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "astera-labs",
+      "displayName": "Astera Labs",
+      "description": "NVIDIA identifies PCIe connectivity across named platform families. Astera separately announced NVLink Fusion collaboration.",
+      "sourceIds": [
+        "astera-nvidia-connectivity"
+      ],
+      "kind": "company",
+      "legalName": "Astera Labs, Inc.",
+      "ticker": "ALAB",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "industry": "High-speed connectivity",
+      "logo": "AL",
+      "website": "https://www.asteralabs.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "hanmi-semiconductor",
+      "displayName": "Hanmi Semiconductor",
+      "description": "Hanmi disclosed an SK hynix order for HBM4 production equipment.",
+      "sourceIds": [
+        "hanmi-hbm4-bonder"
+      ],
+      "kind": "company",
+      "legalName": "Hanmi Semiconductor Co., Ltd.",
+      "ticker": "042700",
+      "exchange": "KRX",
+      "country": "South Korea",
+      "industry": "Semiconductor bonding equipment",
+      "logo": "HM",
+      "website": "https://www.hanmisemi.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "lite-on",
+      "displayName": "Lite-On",
+      "description": "NVIDIA lists Lite-On in the power component group for its 800 VDC architecture.",
+      "sourceIds": [
+        "nvidia-800v-roles"
+      ],
+      "kind": "company",
+      "legalName": "Lite-On Technology Corporation",
+      "ticker": "2301",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "industry": "Power system components",
+      "logo": "LT",
+      "website": "https://www.liteon.com",
+      "financialPeriods": [],
+      "coverage": "Relationship only"
+    },
+    {
+      "id": "eaton",
+      "displayName": "Eaton",
+      "description": "NVIDIA lists Eaton in the data-center power systems group for its 800 VDC architecture.",
+      "sourceIds": [
+        "nvidia-800v-roles"
+      ],
+      "kind": "company",
+      "legalName": "Eaton Corporation plc",
+      "ticker": "ETN",
+      "exchange": "NYSE",
+      "country": "Ireland",
+      "industry": "Data-center power systems",
+      "logo": "ET",
+      "website": "https://www.eaton.com",
       "financialPeriods": [],
       "coverage": "Relationship only"
     },
@@ -1599,7 +1812,16 @@
       "verificationStatus": "Officially Disclosed",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Implied revenue",
+        "amountMillions": 47506.36,
+        "currency": "USD",
+        "period": "FY2026 · ended 2026-01-25",
+        "revenueBaseMillions": 215938,
+        "evidenceId": "nv26",
+        "note": "Calculated from the disclosed customer share and the supplier’s reported annual revenue. The share was rounded in the filing."
+      }
     },
     {
       "id": "nv-b-26",
@@ -1622,7 +1844,16 @@
       "verificationStatus": "Officially Disclosed",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Implied revenue",
+        "amountMillions": 30231.320000000003,
+        "currency": "USD",
+        "period": "FY2026 · ended 2026-01-25",
+        "revenueBaseMillions": 215938,
+        "evidenceId": "nv26",
+        "note": "Calculated from the disclosed customer share and the supplier’s reported annual revenue. The share was rounded in the filing."
+      }
     },
     {
       "id": "nv-top-25",
@@ -1645,7 +1876,16 @@
       "verificationStatus": "Historical",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Implied revenue",
+        "amountMillions": 15659.64,
+        "currency": "USD",
+        "period": "FY2025 · ended 2025-01-26",
+        "revenueBaseMillions": 130497,
+        "evidenceId": "nv26",
+        "note": "Calculated from the disclosed customer share and the supplier’s reported annual revenue. The share was rounded in the filing."
+      }
     },
     {
       "id": "nv-next-25",
@@ -1668,7 +1908,16 @@
       "verificationStatus": "Historical",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Implied revenue",
+        "amountMillions": 14354.67,
+        "currency": "USD",
+        "period": "FY2025 · ended 2025-01-26",
+        "revenueBaseMillions": 130497,
+        "evidenceId": "nv26",
+        "note": "Calculated from the disclosed customer share and the supplier’s reported annual revenue. The share was rounded in the filing."
+      }
     },
     {
       "id": "nv-third-25",
@@ -1691,7 +1940,16 @@
       "verificationStatus": "Historical",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Implied revenue",
+        "amountMillions": 14354.67,
+        "currency": "USD",
+        "period": "FY2025 · ended 2025-01-26",
+        "revenueBaseMillions": 130497,
+        "evidenceId": "nv26",
+        "note": "Calculated from the disclosed customer share and the supplier’s reported annual revenue. The share was rounded in the filing."
+      }
     },
     {
       "id": "tsmc-apple",
@@ -1923,7 +2181,15 @@
       "verificationStatus": "Officially Disclosed",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Reported revenue",
+        "amountMillions": 726974.278,
+        "currency": "TWD",
+        "period": "FY2025 · ended 2025-12-31",
+        "evidenceId": "t25",
+        "note": "TSMC reports both the customer sales amount and a rounded share of its consolidated net revenue. The customer’s name is undisclosed."
+      }
     },
     {
       "id": "t-b-25",
@@ -1946,7 +2212,15 @@
       "verificationStatus": "Officially Disclosed",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Reported revenue",
+        "amountMillions": 645178.671,
+        "currency": "TWD",
+        "period": "FY2025 · ended 2025-12-31",
+        "evidenceId": "t25",
+        "note": "TSMC reports both the customer sales amount and a rounded share of its consolidated net revenue. The customer’s name is undisclosed."
+      }
     },
     {
       "id": "t-a-24",
@@ -1969,7 +2243,15 @@
       "verificationStatus": "Historical",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Reported revenue",
+        "amountMillions": 352271.213,
+        "currency": "TWD",
+        "period": "FY2024 · ended 2024-12-31",
+        "evidenceId": "t25",
+        "note": "TSMC reports both the customer sales amount and a rounded share of its consolidated net revenue. The customer’s name is undisclosed."
+      }
     },
     {
       "id": "t-b-24",
@@ -1992,7 +2274,15 @@
       "verificationStatus": "Historical",
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
-      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed."
+      "note": "Disclosed share refers to the reporting supplier’s own revenue in the stated period. Customer identity is undisclosed.",
+      "financial": {
+        "kind": "Reported revenue",
+        "amountMillions": 624345.477,
+        "currency": "TWD",
+        "period": "FY2024 · ended 2024-12-31",
+        "evidenceId": "t25",
+        "note": "TSMC reports both the customer sales amount and a rounded share of its consolidated net revenue. The customer’s name is undisclosed."
+      }
     },
     {
       "id": "apple-phone",
@@ -2386,6 +2676,347 @@
       "lastVerifiedAt": "2026-12-01",
       "independentlyCorroborated": false,
       "note": "No quantitative dependency is disclosed for this relationship."
+    },
+    {
+      "id": "ibiden-nvidia-ono-reservation",
+      "sourceId": "ibiden",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Ono GPU substrate capacity reservation",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-10-21",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-october-capacity",
+        "ibiden-ono-cell8"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA reports a multibillion-dollar reservation advance for the Ono expansion, with an approximately 3× plant capacity target and incremental ramp from Q1 2028. Ibiden’s November 30 filing describes a distinct Cell 8 capital plan of about JPY 171.5 billion and mass production from Ibiden fiscal 2030. The Cell 8 filing gives no customer allocation."
+    },
+    {
+      "id": "unimicron-nvidia-kf-reservation",
+      "sourceId": "unimicron",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "KF substrate site expansion",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-10-21",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-october-capacity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The Taiwan program targets its first incremental capacity in Q2 2027 and full planned capacity by mid-2028. Qualified production at each milestone remains to be disclosed."
+    },
+    {
+      "id": "kinsus-nvidia-abf-reservation",
+      "sourceId": "kinsus",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "NVIDIA-dedicated ABF substrate expansion",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-11-17",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-november-capacity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Kinsus targets more than 3.5× its current NVIDIA-dedicated advanced ABF substrate capacity at the Taoyuan Youth campus. Initial production is expected in H2 2027, with the incremental capacity targeted for Q3 2028."
+    },
+    {
+      "id": "sem-nvidia-substrate-capacity",
+      "sourceId": "samsung-electromechanics",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Sejong and Busan substrate capacity",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-11-17",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-october-capacity",
+        "nvidia-november-capacity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA announced existing South Korean capacity in October, then disclosed an amendment for production upgrades in November. Sejong and Busan are named in the broader program. The amount allocated to NVIDIA was not quantified."
+    },
+    {
+      "id": "kyec-nvidia-test-reservation",
+      "sourceId": "kyec",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "USD 1.1B U.S. test capacity advance",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-10-21",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-october-capacity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The announced advance supports U.S. facilities and test equipment. High-volume production was targeted for April 2027. NVIDIA’s capacity-doubling goal covers the company’s broader testing network.",
+      "financial": {
+        "kind": "Capacity reservation advance",
+        "amountMillions": 1100,
+        "currency": "USD",
+        "period": "October 2026 announcement",
+        "evidenceId": "nvidia-october-capacity",
+        "note": "NVIDIA announced an advance to reserve KYEC testing capacity and support new U.S. facilities and equipment."
+      }
+    },
+    {
+      "id": "amkor-nvidia-packaging-expansion",
+      "sourceId": "amkor",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Arizona and South Korea advanced packaging",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-10-21",
+      "validTo": null,
+      "evidenceIds": [
+        "amkor-nvidia-expansion",
+        "nvidia-october-capacity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Amkor reports about USD 3 billion in combined multiyear arrangements that include prepayments. NVIDIA identifies a South Korea interposer wafer capacity increase target of more than 300% by the end of 2028. The total agreement value does not establish cash already transferred.",
+      "financial": {
+        "kind": "Announced contract value",
+        "amountMillions": 3000,
+        "currency": "USD",
+        "period": "October 2026 · combined multiyear agreements",
+        "evidenceId": "amkor-nvidia-expansion",
+        "note": "Amkor’s aggregate figure covers Arizona and South Korea. The agreements include prepayments. The total describes the agreement value."
+      }
+    },
+    {
+      "id": "spil-nvidia-advanced-packaging",
+      "sourceId": "spil",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Dedicated advanced packaging expansion",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-11-17",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-november-capacity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "A multiyear program with multibillion-dollar NVIDIA funding is expected to expand SPIL’s dedicated advanced packaging capacity by mid-2029. The primary release provides a timeline without a capacity multiple."
+    },
+    {
+      "id": "spil-nvidia-cpo-engine",
+      "sourceId": "spil",
+      "targetId": "nvidia",
+      "relationshipType": "Capacity agreement",
+      "label": "Co-packaged optical engine capacity",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-10-21",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-october-capacity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "SPIL targets a 15× increase in optical-engine capacity by mid-2027 and a further doubling by the end of 2028. The disclosed targets apply to optical engines."
+    },
+    {
+      "id": "astera-nvidia-pcie",
+      "sourceId": "astera-labs",
+      "targetId": "nvidia",
+      "relationshipType": "Industry program",
+      "label": "PCIe connectivity on HGX, MGX and NVL72",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-05-19",
+      "validTo": null,
+      "evidenceIds": [
+        "astera-nvidia-connectivity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA confirms named platform adoption across these generations. The announcement does not provide a bill of materials for every configuration or supplier spend."
+    },
+    {
+      "id": "astera-nvidia-nvlink",
+      "sourceId": "astera-labs",
+      "targetId": "nvidia",
+      "relationshipType": "Announced collaboration",
+      "label": "NVLink Fusion ecosystem development",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-05-19",
+      "validTo": null,
+      "evidenceIds": [
+        "astera-nvidia-connectivity"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "The new collaboration covers NVLink Fusion connectivity development. The PCIe deployments named in the release are a separate relationship."
+    },
+    {
+      "id": "hanmi-hynix-hbm4-bonders",
+      "sourceId": "hanmi-semiconductor",
+      "targetId": "skhynix",
+      "relationshipType": "Capacity agreement",
+      "label": "HBM4 thermocompression bonding equipment",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-06-08",
+      "validTo": null,
+      "evidenceIds": [
+        "hanmi-hbm4-bonder"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "Hanmi reported a KRW 44.2 billion equipment order excluding VAT, with no advance payment and a scheduled delivery deadline of September 2, 2026, subject to change. SK hynix is the named counterparty. NVIDIA allocation and actual delivery were not established in the cited filing."
+    },
+    {
+      "id": "hynix-nvidia-rubin-oip",
+      "sourceId": "skhynix",
+      "targetId": "nvidia",
+      "relationshipType": "Industry program",
+      "label": "Vera Rubin HBM4 and SOCAMM2 exhibited configuration",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2026,
+      "validFrom": "2026-09-28",
+      "validTo": null,
+      "evidenceIds": [
+        "hynix-rubin-oip"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "SK hynix shows Vera Rubin with 36 GB 12-layer HBM4 and a 96 GB SOCAMM2 module. This identifies an exhibited configuration; public supplier-share and fleet-level allocation remain unavailable."
+    },
+    {
+      "id": "liteon-nvidia-800v-components",
+      "sourceId": "lite-on",
+      "targetId": "nvidia",
+      "relationshipType": "Industry program",
+      "label": "800 VDC power-system components",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-05-20",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-800v-roles"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA lists Lite-On as a component partner in the design ecosystem. Procurement counterparties and order volumes were not identified."
+    },
+    {
+      "id": "eaton-nvidia-800v-power",
+      "sourceId": "eaton",
+      "targetId": "nvidia",
+      "relationshipType": "Industry program",
+      "label": "800 VDC data-center power systems",
+      "direction": "provider-to-dependent",
+      "propagation": "context",
+      "productScope": null,
+      "revenueExposure": null,
+      "exposureDenominator": null,
+      "exposurePeriod": null,
+      "observationYear": 2025,
+      "validFrom": "2025-05-20",
+      "validTo": null,
+      "evidenceIds": [
+        "nvidia-800v-roles"
+      ],
+      "verificationStatus": "Officially Disclosed",
+      "lastVerifiedAt": "2026-12-02",
+      "independentlyCorroborated": false,
+      "note": "NVIDIA names Eaton at the facility-power layer. The article does not identify a specific installation, shipment or order."
     },
     {
       "id": "tsmc-nvidia-cowos",
@@ -2877,7 +3508,7 @@
       "sourceId": "fabrinet",
       "targetId": "nvidia",
       "relationshipType": "Direct customer",
-      "label": "NVIDIA share of Fabrinet revenue",
+      "label": "NVIDIA share of Fabrinet revenue · FY2026",
       "direction": "provider-to-dependent",
       "propagation": "demand",
       "productScope": null,
@@ -2893,14 +3524,23 @@
       "verificationStatus": "Officially Disclosed",
       "lastVerifiedAt": "2026-12-02",
       "independentlyCorroborated": false,
-      "note": "NVIDIA is a named customer in Fabrinet’s filing. This share measures Fabrinet’s exposure to NVIDIA demand."
+      "note": "NVIDIA is a named customer in Fabrinet’s filing. This share measures Fabrinet’s exposure to NVIDIA demand.",
+      "financial": {
+        "kind": "Implied revenue",
+        "amountMillions": 756.4988109999999,
+        "currency": "USD",
+        "period": "FY2026 · ended 2026-06-26",
+        "revenueBaseMillions": 4641.097,
+        "evidenceId": "fabrinet26",
+        "note": "Calculated from the disclosed customer share and the supplier’s reported annual revenue. The share was rounded in the filing."
+      }
     },
     {
       "id": "fabrinet-nvidia-fy2025",
       "sourceId": "fabrinet",
       "targetId": "nvidia",
       "relationshipType": "Direct customer",
-      "label": "NVIDIA share of Fabrinet revenue",
+      "label": "NVIDIA share of Fabrinet revenue · FY2025",
       "direction": "provider-to-dependent",
       "propagation": "demand",
       "productScope": null,
@@ -2916,7 +3556,16 @@
       "verificationStatus": "Historical",
       "lastVerifiedAt": "2026-12-02",
       "independentlyCorroborated": false,
-      "note": "NVIDIA is a named customer in Fabrinet’s filing. This share measures Fabrinet’s exposure to NVIDIA demand."
+      "note": "NVIDIA is a named customer in Fabrinet’s filing. This share measures Fabrinet’s exposure to NVIDIA demand.",
+      "financial": {
+        "kind": "Implied revenue",
+        "amountMillions": 943.7342520000002,
+        "currency": "USD",
+        "period": "FY2025 · ended 2025-06-27",
+        "revenueBaseMillions": 3419.327,
+        "evidenceId": "fabrinet26",
+        "note": "Calculated from the disclosed customer share and the supplier’s reported annual revenue. The share was rounded in the filing."
+      }
     },
     {
       "id": "asml-skhynix",
@@ -3263,7 +3912,15 @@
       "verificationStatus": "Officially Disclosed",
       "lastVerifiedAt": "2026-12-02",
       "independentlyCorroborated": false,
-      "note": "USD 6.3 billion was the initial order amount. The order covers qualifying residual capacity through 2032 subject to contractual conditions."
+      "note": "USD 6.3 billion was the initial order amount. The order covers qualifying residual capacity through 2032 subject to contractual conditions.",
+      "financial": {
+        "kind": "Initial contract value",
+        "amountMillions": 6300,
+        "currency": "USD",
+        "period": "September 2025 order · through April 2032",
+        "evidenceId": "coreweave-order",
+        "note": "CoreWeave disclosed an initial order value for qualifying residual capacity. Payments depend on delivery, availability and other contractual conditions."
+      }
     },
     {
       "id": "nvidia-coreweave-strategy",
@@ -3535,12 +4192,13 @@
       "validFrom": "2026-05-06",
       "validTo": null,
       "evidenceIds": [
-        "anthropic-spacex"
+        "anthropic-spacex",
+        "spacex-colossus-anthropic"
       ],
       "verificationStatus": "Officially Disclosed",
       "lastVerifiedAt": "2026-12-02",
       "independentlyCorroborated": false,
-      "note": "The signed agreement describes access to more than 300 MW and over 220,000 NVIDIA GPUs. Utilization was undisclosed."
+      "note": "Anthropic describes an agreement covering Colossus 1 capacity, more than 300 MW and over 220,000 NVIDIA GPUs. The operator identifies H100, H200 and GB200 systems in the cluster. Contract economics, GPU counts by model and actual utilization were undisclosed."
     },
     {
       "id": "nvidia-spacex-vera",
@@ -4027,6 +4685,171 @@
       "reportingPeriod": "MI300X launch listed as December 2023",
       "supportingExcerpt": "AMD lists the Instinct MI300X with TSMC 5 nm and 6 nm FinFET lithography.",
       "evidenceType": "official reference"
+    },
+    {
+      "id": "nvidia-segment-results",
+      "publisher": "NVIDIA · SEC EDGAR",
+      "documentTitle": "NVIDIA FY2026 Form 10-K segment results",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R42.htm",
+      "publicationDate": "2026-02-25",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "FY2026 ended January 25, 2026 and prior-year comparatives",
+      "supportingExcerpt": "The segment note discloses Compute & Networking and Graphics operating income, with separate reconciliation items at the consolidated level.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "micron-h200",
+      "publisher": "Micron",
+      "documentTitle": "Micron HBM3E volume production and H200 specification",
+      "sourceUrl": "https://investors.micron.com/news/press-release/2024/Micron-Commences-Volume-Production-of-Industry-Leading-HBM3E-Solution-to-Accelerate-the-Growth-of-AI-02-26-2024/default.aspx",
+      "publicationDate": "2024-02-26",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "February 2024 production announcement",
+      "supportingExcerpt": "Micron identifies its 24 GB eight-high HBM3E stack for the NVIDIA H200 Tensor Core GPU.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "nvidia-october-capacity",
+      "publisher": "NVIDIA",
+      "documentTitle": "October semiconductor capacity expansion",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout/",
+      "publicationDate": "2026-10-21",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "October 2026 capacity agreements",
+      "supportingExcerpt": "NVIDIA names Ibiden, Unimicron and Samsung Electro-Mechanics in substrate expansion, Amkor in packaging, KYEC in test, and SPIL in optical-engine expansion. The company outlines future capacity milestones.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "nvidia-november-capacity",
+      "publisher": "NVIDIA",
+      "documentTitle": "November supply chain commitments and the Rubin ramp",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
+      "publicationDate": "2026-11-17",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "November 2026 supplier announcements",
+      "supportingExcerpt": "NVIDIA describes agreements involving Kinsus, Samsung Electro-Mechanics, Amkor and SPIL, and identifies TSMC’s 5 nm, 3 nm and CoWoS technologies in the Vera Rubin production ramp.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "amkor-nvidia-expansion",
+      "publisher": "Amkor",
+      "documentTitle": "Amkor’s Arizona and South Korea advanced packaging agreements",
+      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-and-nvidia-advance-strategic-partnership-ai",
+      "publicationDate": "2026-10-21",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "October 2026 expansion and multiyear agreement value",
+      "supportingExcerpt": "Amkor puts its combined Arizona and South Korea multiyear agreements with NVIDIA at USD 3 billion following the additional commitment. The agreements include prepayments.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "ibiden-ono-cell8",
+      "publisher": "Ibiden",
+      "documentTitle": "Ibiden board approves Ono Cell 8 investment",
+      "sourceUrl": "https://www.ibiden.com/ir/items/261130_koteshisan.pdf",
+      "publicationDate": "2026-11-30",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "November 2026 capex plan",
+      "supportingExcerpt": "Ibiden plans approximately JPY 171.5 billion of investment in Cell 8 for GPU substrates, with mass production planned to begin in fiscal 2030. The company does not identify a customer in this disclosure.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "hanmi-hbm4-bonder",
+      "publisher": "Hanmi Semiconductor · Korea Exchange",
+      "documentTitle": "Hanmi’s SK hynix HBM4 bonding equipment contract",
+      "sourceUrl": "https://kind.krx.co.kr/external/2026/06/08/000436/20260520000503/91370.htm",
+      "publicationDate": "2026-06-08",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "June 2026 contract award",
+      "supportingExcerpt": "Hanmi reports a KRW 44.2 billion contract with SK hynix for TC BONDER 4.5 GRIFFIN equipment used in HBM4 manufacturing. This is an equipment order.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "hynix-rubin-oip",
+      "publisher": "SK hynix",
+      "documentTitle": "SK hynix’s Vera Rubin configuration at TSMC OIP",
+      "sourceUrl": "https://news.skhynix.com/en/tsmc-oip-conference-2026-3/",
+      "publicationDate": "2026-09-28",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "September 2026 exhibited configuration",
+      "supportingExcerpt": "SK hynix describes a Vera Rubin configuration with its 12-layer 36 GB HBM4 and 96 GB SOCAMM2. The exhibit does not provide allocation by vendor.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "astera-nvidia-connectivity",
+      "publisher": "Astera Labs",
+      "documentTitle": "Astera Labs PCIe adoption and NVLink Fusion collaboration",
+      "sourceUrl": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-expands-collaboration-nvidia-advance-nvlink-fusion",
+      "publicationDate": "2025-05-19",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "May 2025 partnership announcement",
+      "supportingExcerpt": "An NVIDIA executive confirms use of Astera Labs PCIe connectivity across HGX, MGX and NVL72. The release separately announces collaboration around NVLink Fusion.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "nvidia-800v-roles",
+      "publisher": "NVIDIA Developer",
+      "documentTitle": "800 VDC design partners by power-system layer",
+      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/",
+      "publicationDate": "2025-05-20",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "800 VDC reference architecture",
+      "supportingExcerpt": "NVIDIA lists Lite-On in power-system components and Eaton in data-center power systems. The article describes design participation.",
+      "evidenceType": "official reference"
+    },
+    {
+      "id": "spacex-colossus-anthropic",
+      "publisher": "SpaceX Super Intelligence",
+      "documentTitle": "Colossus 1 capacity and accelerator generations",
+      "sourceUrl": "https://spacexsi.com/news/anthropic-compute-partnership",
+      "publicationDate": "2026-05-06",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "May 2026 compute access agreement",
+      "supportingExcerpt": "The provider identifies more than 220,000 NVIDIA GPUs at Colossus 1 and names H100, H200 and GB200 in the same cluster.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "nvidia-fy27-calendar",
+      "publisher": "NVIDIA · SEC EDGAR",
+      "documentTitle": "NVIDIA’s fiscal 2027 calendar and extra week",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/R8.htm",
+      "publicationDate": "2026-08-26",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "FY2027 fiscal calendar",
+      "supportingExcerpt": "NVIDIA identifies FY2027 as a 53-week fiscal year and Q4 FY2027 as a 14-week quarter.",
+      "evidenceType": "filing"
+    },
+    {
+      "id": "openai-stargate-abilene",
+      "publisher": "OpenAI",
+      "documentTitle": "Abilene hardware and cloud operator",
+      "sourceUrl": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/",
+      "publicationDate": "2026-04-29",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "April 2026 project update",
+      "supportingExcerpt": "OpenAI says GPT-5.5 was trained at the Stargate Abilene site, which runs NVIDIA GB200 systems on Oracle Cloud Infrastructure.",
+      "evidenceType": "announcement"
+    },
+    {
+      "id": "nintendo-switch2",
+      "publisher": "Nintendo",
+      "documentTitle": "Nintendo Switch 2 technical specifications",
+      "sourceUrl": "https://www.nintendo.com/en-ca/gaming-systems/switch-2/tech-specs/",
+      "publicationDate": null,
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Switch 2 product specifications",
+      "supportingExcerpt": "Nintendo identifies a custom NVIDIA processor in the CPU/GPU field of the console specifications.",
+      "evidenceType": "official reference"
+    },
+    {
+      "id": "nvidia-q3fy27-edgar",
+      "publisher": "NVIDIA · SEC EDGAR",
+      "documentTitle": "Q3 FY2027 outlook, balance sheet and cash flow statement",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+      "publicationDate": "2026-11-17",
+      "accessedAt": "2026-12-02",
+      "reportingPeriod": "Quarter ended October 25, 2026",
+      "supportingExcerpt": "NVIDIA reports USD 48.253 billion of quarterly operating cash flow and USD 65.287 billion of quarterly GAAP net income. Closing receivables were USD 81.033 billion and inventories USD 39.724 billion. Its fourth-quarter revenue outlook was USD 130 billion ±3%.",
+      "evidenceType": "filing"
     },
     {
       "id": "tsmc-3dfabric",
@@ -4624,6 +5447,394 @@
           "evidenceIds": [
             "openai-monthly-revenue",
             "openai-confidential-s1"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "nvidia",
+      "steps": [
+        {
+          "id": "foundry",
+          "label": "Upstream · Wafers & equipment",
+          "summary": "TSMC fabricates Blackwell GPU dies",
+          "note": "The Blackwell launch identifies TSMC’s custom 4NP process and two reticle-sized GPU dies linked in one package. NVIDIA also names Samsung Electronics as a foundry in its FY2026 filing. ASML’s documented High NA work with TSMC and SK hynix sits one step farther upstream. Equipment installation and product-specific GPU fabrication are separate observations.",
+          "readings": [],
+          "gaps": [
+            "Wafer allocation by foundry and fab",
+            "Qualified wafer starts and die yield"
+          ],
+          "evidenceIds": [
+            "blackwell",
+            "nv26",
+            "asml26",
+            "hynix-asml",
+            "tsmc-suppliers25"
+          ],
+          "relationshipIds": [
+            "tsmc-nvidia",
+            "samsung-nvidia",
+            "asml-tsmc",
+            "asml-skhynix",
+            "applied-tsmc-support",
+            "kla-tsmc-support"
+          ]
+        },
+        {
+          "id": "memory",
+          "label": "Upstream · High-bandwidth memory",
+          "summary": "Micron HBM3E for H200 and HBM4 for Rubin",
+          "note": "Micron identifies an eight-high, 24 GB HBM3E stack for H200 and reports volume shipments of twelve-high, 36 GB HBM4 designed for Vera Rubin in calendar Q1 2026. SK hynix showed a Rubin configuration with 36 GB HBM4 and 96 GB SOCAMM2. One level upstream, Hanmi’s Korea Exchange filing identifies a KRW 44.2 billion order from SK hynix for HBM4 bonding equipment. This order covers equipment for SK hynix and gives no NVIDIA allocation.",
+          "readings": [],
+          "gaps": [
+            "Supplier share and pricing by GPU model",
+            "Qualified capacity available for each generation"
+          ],
+          "evidenceIds": [
+            "nv26",
+            "micron-h200",
+            "micron-rubin",
+            "hynix-nv-memory",
+            "hynix-rubin-oip",
+            "hanmi-hbm4-bonder"
+          ],
+          "relationshipIds": [
+            "micron-nvidia",
+            "hynix-nvidia-rubin-oip",
+            "hanmi-hynix-hbm4-bonders",
+            "skh-nvidia",
+            "samsung-nvidia",
+            "hynix-nvidia-memory-plan"
+          ]
+        },
+        {
+          "id": "packaging",
+          "label": "Upstream · Packaging, substrates & test",
+          "summary": "CoWoS, ABF substrates and reserved test capacity",
+          "note": "NVIDIA ties TSMC CoWoS to the Vera Rubin ramp. The vendor cards give the scope and schedule for seven capacity programs. For example, KYEC targets high-volume U.S. test output in April 2027, Unimicron targets additional KF substrate capacity in Q2 2027, and Ibiden’s Ono expansion targets a ramp from Q1 2028. Track reservation advances, qualified output and reported shipments as separate milestones.",
+          "readings": [],
+          "gaps": [
+            "Qualified output by supplier and package generation",
+            "Actual production dates against announced milestones"
+          ],
+          "evidenceIds": [
+            "nv26",
+            "tsmc-3dfabric",
+            "nvidia-october-capacity",
+            "nvidia-november-capacity",
+            "amkor-nvidia-expansion",
+            "ibiden-ono-cell8"
+          ],
+          "relationshipIds": [
+            "tsmc-nvidia-cowos",
+            "ibiden-nvidia-ono-reservation",
+            "unimicron-nvidia-kf-reservation",
+            "kinsus-nvidia-abf-reservation",
+            "sem-nvidia-substrate-capacity",
+            "amkor-nvidia-packaging-expansion",
+            "spil-nvidia-advanced-packaging",
+            "kyec-nvidia-test-reservation"
+          ]
+        },
+        {
+          "id": "optics",
+          "label": "Infrastructure · Photonics & networking",
+          "summary": "Optical engines, PCIe connectivity and NVLink Fusion",
+          "note": "Coherent and Lumentum have separate capacity agreements with NVIDIA. SPIL’s optical-engine target is 15× by mid-2027. NVIDIA confirms existing uses of Astera’s PCIe solutions across HGX, MGX and NVL72 alongside a separate NVLink Fusion collaboration. Fabrinet attributes 16.3% of its own FY2026 consolidated revenue to sales to NVIDIA.",
+          "readings": [],
+          "gaps": [
+            "Optical attach rates by rack generation",
+            "Shipments against capacity commitments"
+          ],
+          "evidenceIds": [
+            "coherent-optics",
+            "lumentum-optics",
+            "corning-optics",
+            "fabrinet26",
+            "astera-nvidia-connectivity",
+            "nvidia-october-capacity"
+          ],
+          "relationshipIds": [
+            "spil-nvidia-cpo-engine",
+            "astera-nvidia-pcie",
+            "astera-nvidia-nvlink",
+            "coherent-nvidia-optics",
+            "lumentum-nvidia-optics",
+            "corning-nvidia-optics",
+            "fabrinet-nvidia-fy2026",
+            "fabrinet-nvidia-fy2025"
+          ]
+        },
+        {
+          "id": "power",
+          "label": "Infrastructure · Power & cooling",
+          "summary": "800 VDC components and facility power",
+          "note": "NVIDIA’s 800 VDC reference architecture places Delta and Lite-On in power-system components and Eaton and Vertiv in facility-level power systems. These published design roles identify where to look for future supply or deployment disclosures. Commissioned capacity depends on the operator, the site and the installed equipment.",
+          "readings": [],
+          "gaps": [
+            "Purchase orders by operator and site",
+            "Energized or commissioned capacity"
+          ],
+          "evidenceIds": [
+            "delta-800v",
+            "vertiv-800v",
+            "nvidia-800v-roles"
+          ],
+          "relationshipIds": [
+            "delta-nvidia-800v",
+            "liteon-nvidia-800v-components",
+            "eaton-nvidia-800v-power",
+            "vertiv-nvidia-800v"
+          ]
+        },
+        {
+          "id": "systems",
+          "label": "Downstream · Systems & integration",
+          "summary": "Dell ships initial Rubin systems to CoreWeave",
+          "note": "Dell reports initial Vera Rubin system shipments to CoreWeave. NVIDIA’s production announcement also names Foxconn, QCT, Wiwynn and Supermicro as ecosystem participants. Its annual filing identifies Foxconn and Wistron as manufacturing contractors. Initial rack shipment, installation and customer acceptance are distinct events.",
+          "readings": [],
+          "gaps": [
+            "Units by integrator",
+            "Rack acceptance and commissioning dates"
+          ],
+          "evidenceIds": [
+            "dell-coreweave-rubin",
+            "rubin-production",
+            "nv26"
+          ],
+          "relationshipIds": [
+            "dell-coreweave-rubin",
+            "nvidia-foxconn-rubin",
+            "nvidia-qct-rubin",
+            "nvidia-wiwynn-rubin",
+            "nvidia-supermicro-rubin",
+            "wistron-nvidia"
+          ]
+        },
+        {
+          "id": "cloud",
+          "label": "Downstream · Cloud operators",
+          "summary": "B200 instances, GB200 systems and Rubin racks",
+          "note": "AWS’s EC2 P6-B200 and Google Cloud’s A4 use Blackwell B200. Azure documents a GB200 deployment, and OCI and Nebius announced GB200 availability. NVIDIA subsequently identified running Vera Rubin racks at CoreWeave, Google Cloud, Azure, OCI and Nebius. The Q3 Data Center figures below are reported by customer market, with individual cloud-provider revenue undisclosed.",
+          "readings": [
+            {
+              "label": "Q3 FY2027 Data Center · Hyperscale",
+              "value": 60100,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-cfo"
+            },
+            {
+              "label": "Q3 FY2027 Data Center · AI Clouds, Industrial & Enterprise",
+              "value": 47500,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-cfo"
+            }
+          ],
+          "gaps": [
+            "Installed fleet size by provider and location",
+            "Utilization, rental prices and purchasing channel"
+          ],
+          "evidenceIds": [
+            "aws",
+            "google",
+            "azure",
+            "oracle-gb200",
+            "nebius-gb200",
+            "nvidia-q3fy27",
+            "nvidia-q3fy27-cfo",
+            "coreweave-order"
+          ],
+          "relationshipIds": [
+            "nvidia-aws",
+            "nvidia-google",
+            "nvidia-ms",
+            "nvidia-oracle-gb200",
+            "nvidia-nebius-gb200",
+            "coreweave-nvidia-capacity"
+          ]
+        },
+        {
+          "id": "end-markets",
+          "label": "Downstream · End markets",
+          "summary": "OpenAI model training and Nintendo hardware",
+          "note": "OpenAI reports training GPT-5.5 at Abilene on NVIDIA GB200 systems run on OCI. Anthropic’s Colossus 1 arrangement gives a second example of cloud capacity accessed by a model developer. The operator names H100, H200 and GB200 at the site. Nintendo separately identifies a custom NVIDIA processor in Switch 2. NVIDIA’s FY2026 filing reports two direct customers at 22% and 14% of consolidated revenue, with their identities withheld.",
+          "readings": [],
+          "gaps": [
+            "Contract value attributable to Abilene hardware",
+            "Colossus deployment by GPU model",
+            "Nintendo per-unit economics",
+            "Identities of the disclosed direct customers"
+          ],
+          "evidenceIds": [
+            "openai-stargate-abilene",
+            "openai-nv-rubin",
+            "anthropic-spacex",
+            "spacex-colossus-anthropic",
+            "nintendo-switch2",
+            "nv26"
+          ],
+          "relationshipIds": [
+            "oracle-openai-usage",
+            "spacex-anthropic-capacity",
+            "nv-a-26",
+            "nv-b-26"
+          ]
+        },
+        {
+          "id": "guidance",
+          "label": "Outlook · Q4 FY2027",
+          "summary": "Q4 guidance adjusted for the extra week",
+          "note": "The $130B revenue midpoint is 12.2% above Q3 on total quarterly revenue. Q4 spans 14 weeks and Q3 spans 13. On that basis, average weekly revenue moves from $8.91B to $9.29B, an increase of 4.2% at the midpoint. NVIDIA guided to a 71–72% GAAP gross margin and assumed zero China Data Center compute revenue in its Q4 outlook.",
+          "readings": [
+            {
+              "label": "Q4 revenue guidance midpoint",
+              "value": 130000,
+              "unit": "USD millions",
+              "asOf": "2026-11-17",
+              "evidenceId": "nvidia-q3fy27-edgar"
+            },
+            {
+              "label": "Q4 guidance low (midpoint − 3%)",
+              "value": 126100,
+              "unit": "USD millions",
+              "asOf": "2026-11-17",
+              "evidenceId": "nvidia-q3fy27-edgar"
+            },
+            {
+              "label": "Q4 guidance high (midpoint + 3%)",
+              "value": 133900,
+              "unit": "USD millions",
+              "asOf": "2026-11-17",
+              "evidenceId": "nvidia-q3fy27-edgar"
+            }
+          ],
+          "gaps": [
+            "Actual Q4 revenue and customer mix"
+          ],
+          "evidenceIds": [
+            "nvidia-q3fy27-edgar",
+            "nvidia-fy27-calendar"
+          ]
+        },
+        {
+          "id": "cash-flow",
+          "label": "Financials · Q3 FY2027",
+          "summary": "Revenue, cash flow and receivables",
+          "note": "Operating cash flow was 73.9% of GAAP net income in Q3 and 66.9% over nine months. Receivables increased from $38.466B to $81.033B and inventory from $21.403B to $39.724B between January 25 and October 25. Reported days sales outstanding increased from 60 to 64 sequentially. NVIDIA attributed the DSO change to Rubin shipment timing and longer terms on certain multiquarter agreements.",
+          "readings": [
+            {
+              "label": "Consolidated quarterly revenue",
+              "value": 115844,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-edgar"
+            },
+            {
+              "label": "Data Center quarterly revenue (rounded)",
+              "value": 107600,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27"
+            },
+            {
+              "label": "Quarterly GAAP net income",
+              "value": 65287,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-edgar"
+            },
+            {
+              "label": "Quarterly operating cash flow",
+              "value": 48253,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-edgar"
+            },
+            {
+              "label": "Ending accounts receivable, net",
+              "value": 81033,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-edgar"
+            },
+            {
+              "label": "Ending inventories",
+              "value": 39724,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-edgar"
+            }
+          ],
+          "gaps": [
+            "Receivables by named customer"
+          ],
+          "evidenceIds": [
+            "nvidia-q3fy27",
+            "nvidia-q3fy27-edgar",
+            "nvidia-q3fy27-cfo"
+          ]
+        },
+        {
+          "id": "commitments",
+          "label": "Risk · Supply commitments & guarantees",
+          "summary": "Separate purchase commitments from contingent credit support",
+          "note": "About 52% of the $390B in supply and capacity commitments falls in FY2028. The CFO attributes the increase from $279B primarily to multiyear memory procurement. The $518B total also includes cloud services, uncommenced data-center leases, equity investments and capital expenditures. The CFO presents $32B of contingent neocloud arrangements and $118B of gross guarantee exposure in separate tables. The $105B SB Energy figure is part of the guarantee total.",
+          "readings": [
+            {
+              "label": "Supply and capacity commitments",
+              "value": 390000,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-cfo"
+            },
+            {
+              "label": "Supply and capacity commitments due in FY2028",
+              "value": 203000,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-cfo"
+            },
+            {
+              "label": "Total scheduled future commitments",
+              "value": 518000,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-cfo"
+            },
+            {
+              "label": "Contingent neocloud commitments",
+              "value": 32000,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-cfo"
+            },
+            {
+              "label": "Maximum gross guarantee exposure",
+              "value": 118000,
+              "unit": "USD millions",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-cfo"
+            },
+            {
+              "label": "SB Energy component of gross guarantee exposure",
+              "value": 105000,
+              "unit": "USD millions",
+              "qualifier": "Up to",
+              "asOf": "2026-10-25",
+              "evidenceId": "nvidia-q3fy27-cfo"
+            }
+          ],
+          "gaps": [
+            "Realized guarantees and project-level repayment outcomes"
+          ],
+          "evidenceIds": [
+            "nvidia-q3fy27-cfo"
+          ],
+          "relationshipIds": [
+            "nvidia-sb-energy-credit",
+            "sb-energy-openai-leases"
           ]
         }
       ]
