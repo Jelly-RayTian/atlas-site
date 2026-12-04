@@ -4,8 +4,28 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-03T02:16:14Z",
+      "checkedAt": "2026-12-04T03:20:45Z",
       "articles": [
+        {
+          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+          "date": "2026-12-03",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+        },
+        {
+          "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+          "date": "2026-12-03",
+          "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
+        },
+        {
+          "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+          "date": "2026-12-03",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
+        },
+        {
+          "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+          "date": "2026-12-03",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+        },
         {
           "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
           "date": "2026-12-02",
@@ -45,34 +65,19 @@
           "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
           "date": "2026-12-01",
           "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
-        },
-        {
-          "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-          "date": "2026-12-01",
-          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
-        },
-        {
-          "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-          "date": "2026-12-01",
-          "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
-        },
-        {
-          "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-          "date": "2026-12-01",
-          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
-        },
-        {
-          "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-          "date": "2026-12-01",
-          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
         }
       ]
     },
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-03T02:16:15Z",
+      "checkedAt": "2026-12-04T03:20:45Z",
       "articles": [
+        {
+          "title": "Apple reveals the winners of the 2026 App Store Awards",
+          "date": "2026-12-03",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/"
+        },
         {
           "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
           "date": "2026-11-30",
@@ -127,19 +132,29 @@
           "title": "Apple TV introduces new Sign Language interpretation feature",
           "date": "2026-11-10",
           "url": "https://www.apple.com/newsroom/2026/11/apple-tv-introduces-new-sign-language-interpretation-feature/"
-        },
-        {
-          "title": "Football Manager and other hit franchises headline Apple Arcade’s holiday lineup",
-          "date": "2026-11-10",
-          "url": "https://www.apple.com/newsroom/2026/11/football-manager-and-other-hit-franchises-headline-apple-arcades-holiday-lineup/"
         }
       ]
     },
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-03T02:16:15Z",
+      "checkedAt": "2026-12-04T03:20:45Z",
       "articles": [
+        {
+          "title": "How we measure alignment",
+          "date": "2026-12-03",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        },
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "date": "2026-12-03",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        },
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "date": "2026-12-03",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        },
         {
           "title": "The demand for frontier intelligence",
           "date": "2026-12-02",
@@ -154,6 +169,11 @@
           "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
           "date": "2026-12-02",
           "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+        },
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "date": "2026-12-02",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
         },
         {
           "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -179,33 +199,13 @@
           "title": "Netomi unlocks the agentic web for the enterprise",
           "date": "2026-11-30",
           "url": "https://openai.com/business/customer-stories/netomi-2026"
-        },
-        {
-          "title": "People must remain in control of the future",
-          "date": "2026-11-30",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-        },
-        {
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "date": "2026-11-30",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-        },
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "date": "2026-11-24",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-        },
-        {
-          "title": "Searching for distant planets with Astra",
-          "date": "2026-11-24",
-          "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-03T02:16:17Z",
+      "checkedAt": "2026-12-04T03:20:47Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
