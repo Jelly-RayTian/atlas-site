@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-04T13:54:33Z",
+      "checkedAt": "2026-12-04T22:02:05Z",
       "articles": [
         {
           "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-04T13:54:33Z",
+      "checkedAt": "2026-12-04T22:02:05Z",
       "articles": [
         {
           "title": "Apple reveals the winners of the 2026 App Store Awards",
@@ -138,8 +138,13 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-04T13:54:33Z",
+      "checkedAt": "2026-12-04T22:02:05Z",
       "articles": [
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "date": "2026-12-04",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        },
         {
           "title": "How we measure alignment",
           "date": "2026-12-03",
@@ -194,18 +199,13 @@
           "title": "OpenAI and AWS expand partnership at re:Invent",
           "date": "2026-12-01",
           "url": "https://openai.com/index/openai-aws-reinvent-2026"
-        },
-        {
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "date": "2026-11-30",
-          "url": "https://openai.com/business/customer-stories/netomi-2026"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-04T13:54:35Z",
+      "checkedAt": "2026-12-04T22:02:07Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
