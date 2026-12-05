@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-04T22:02:05Z",
+      "checkedAt": "2026-12-05T03:40:14Z",
       "articles": [
         {
           "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-04T22:02:05Z",
+      "checkedAt": "2026-12-05T03:40:14Z",
       "articles": [
         {
           "title": "Apple reveals the winners of the 2026 App Store Awards",
@@ -138,12 +138,17 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-04T22:02:05Z",
+      "checkedAt": "2026-12-05T03:40:14Z",
       "articles": [
         {
           "title": "Expanding AI access for California’s public servants",
           "date": "2026-12-04",
           "url": "https://openai.com/index/expanding-ai-access-california-government"
+        },
+        {
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "date": "2026-12-04",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         },
         {
           "title": "How we measure alignment",
@@ -194,18 +199,13 @@
           "title": "Bringing dots to more people in ChatGPT",
           "date": "2026-12-02",
           "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-        },
-        {
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "date": "2026-12-01",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-04T22:02:07Z",
+      "checkedAt": "2026-12-05T03:40:16Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
