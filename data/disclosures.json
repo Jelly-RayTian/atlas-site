@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-05T13:26:45Z",
+      "checkedAt": "2026-12-05T21:55:54Z",
       "articles": [
         {
           "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-05T13:26:45Z",
+      "checkedAt": "2026-12-05T21:55:54Z",
       "articles": [
         {
           "title": "Apple reveals the winners of the 2026 App Store Awards",
@@ -138,8 +138,13 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-05T13:26:45Z",
+      "checkedAt": "2026-12-05T21:55:54Z",
       "articles": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "date": "2026-12-05",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
         {
           "title": "Expanding AI access for California’s public servants",
           "date": "2026-12-04",
@@ -194,18 +199,13 @@
           "title": "Momentic builds software tests that adapt as products change",
           "date": "2026-12-02",
           "url": "https://openai.com/business/customer-stories/momentic"
-        },
-        {
-          "title": "Bringing dots to more people in ChatGPT",
-          "date": "2026-12-02",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-05T13:26:47Z",
+      "checkedAt": "2026-12-05T21:55:57Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
