@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-06T13:37:35Z",
+      "checkedAt": "2026-12-06T21:55:30Z",
       "articles": [
         {
           "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-06T13:37:35Z",
+      "checkedAt": "2026-12-06T21:55:30Z",
       "articles": [
         {
           "title": "Apple reveals the winners of the 2026 App Store Awards",
@@ -138,7 +138,7 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-06T13:37:36Z",
+      "checkedAt": "2026-12-06T21:55:31Z",
       "articles": [
         {
           "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -205,7 +205,7 @@
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-06T13:37:38Z",
+      "checkedAt": "2026-12-06T21:55:32Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
