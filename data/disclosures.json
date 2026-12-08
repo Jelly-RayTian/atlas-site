@@ -4,8 +4,18 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-07T15:34:40Z",
+      "checkedAt": "2026-12-08T05:06:55Z",
       "articles": [
+        {
+          "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+          "date": "2026-12-07",
+          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+        },
+        {
+          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "date": "2026-12-07",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+        },
         {
           "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
           "date": "2026-12-03",
@@ -55,23 +65,13 @@
           "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
           "date": "2026-12-01",
           "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
-        },
-        {
-          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-          "date": "2026-12-01",
-          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
-        },
-        {
-          "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-          "date": "2026-12-01",
-          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
         }
       ]
     },
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-07T15:34:40Z",
+      "checkedAt": "2026-12-08T05:06:55Z",
       "articles": [
         {
           "title": "Apple reveals the winners of the 2026 App Store Awards",
@@ -138,7 +138,7 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-07T15:34:41Z",
+      "checkedAt": "2026-12-08T05:06:55Z",
       "articles": [
         {
           "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -205,7 +205,7 @@
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-07T15:34:42Z",
+      "checkedAt": "2026-12-08T05:06:58Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
