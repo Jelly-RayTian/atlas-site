@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-08T16:49:38Z",
+      "checkedAt": "2026-12-09T02:42:38Z",
       "articles": [
         {
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-08T16:49:38Z",
+      "checkedAt": "2026-12-09T02:42:38Z",
       "articles": [
         {
           "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
@@ -138,8 +138,18 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-08T16:49:38Z",
+      "checkedAt": "2026-12-09T02:42:38Z",
       "articles": [
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "date": "2026-12-08",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        },
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "date": "2026-12-08",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+        },
         {
           "title": "Millennium expands access to OpenAI models and expertise",
           "date": "2026-12-08",
@@ -189,23 +199,13 @@
           "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
           "date": "2026-12-02",
           "url": "https://openai.com/index/expanding-our-salesforce-partnership"
-        },
-        {
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "date": "2026-12-02",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-        },
-        {
-          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-          "date": "2026-12-02",
-          "url": "https://openai.com/business/customer-stories/godaddy"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-08T16:49:39Z",
+      "checkedAt": "2026-12-09T02:42:41Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
