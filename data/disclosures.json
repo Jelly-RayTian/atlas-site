@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-09T02:42:38Z",
+      "checkedAt": "2026-12-09T16:55:52Z",
       "articles": [
         {
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-09T02:42:38Z",
+      "checkedAt": "2026-12-09T16:55:52Z",
       "articles": [
         {
           "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
@@ -138,8 +138,13 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-09T02:42:38Z",
+      "checkedAt": "2026-12-09T16:55:52Z",
       "articles": [
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "date": "2026-12-09",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        },
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
           "date": "2026-12-08",
@@ -194,18 +199,13 @@
           "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "date": "2026-12-02",
           "url": "https://openai.com/business/customer-stories/leave-a-nest"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "date": "2026-12-02",
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-09T02:42:41Z",
+      "checkedAt": "2026-12-09T16:55:54Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
