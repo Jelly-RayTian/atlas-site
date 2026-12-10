@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-09T16:55:52Z",
+      "checkedAt": "2026-12-10T06:55:43Z",
       "articles": [
         {
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-09T16:55:52Z",
+      "checkedAt": "2026-12-10T06:55:43Z",
       "articles": [
         {
           "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
@@ -138,12 +138,22 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-09T16:55:52Z",
+      "checkedAt": "2026-12-10T06:55:43Z",
       "articles": [
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "date": "2026-12-09",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        },
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "date": "2026-12-09",
           "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        },
+        {
+          "title": "How much water and electricity does AI use?",
+          "date": "2026-12-09",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
         },
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -189,23 +199,13 @@
           "title": "Pillsbury is rethinking access to its collective legal knowledge",
           "date": "2026-12-03",
           "url": "https://openai.com/business/customer-stories/pillsbury"
-        },
-        {
-          "title": "The demand for frontier intelligence",
-          "date": "2026-12-02",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-        },
-        {
-          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "date": "2026-12-02",
-          "url": "https://openai.com/business/customer-stories/leave-a-nest"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-09T16:55:54Z",
+      "checkedAt": "2026-12-10T06:55:45Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
