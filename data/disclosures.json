@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-11T00:17:54Z",
+      "checkedAt": "2026-12-11T16:29:43Z",
       "articles": [
         {
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-11T00:17:54Z",
+      "checkedAt": "2026-12-11T16:29:43Z",
       "articles": [
         {
           "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
@@ -138,7 +138,7 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-11T00:17:54Z",
+      "checkedAt": "2026-12-11T16:29:43Z",
       "articles": [
         {
           "title": "Investing in San Francisco",
@@ -205,7 +205,7 @@
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-11T00:17:56Z",
+      "checkedAt": "2026-12-11T16:29:44Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
