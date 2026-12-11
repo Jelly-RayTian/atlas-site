@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-10T06:55:43Z",
+      "checkedAt": "2026-12-11T00:17:54Z",
       "articles": [
         {
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-10T06:55:43Z",
+      "checkedAt": "2026-12-11T00:17:54Z",
       "articles": [
         {
           "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
@@ -138,8 +138,28 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-10T06:55:43Z",
+      "checkedAt": "2026-12-11T00:17:54Z",
       "articles": [
+        {
+          "title": "Investing in San Francisco",
+          "date": "2026-12-10",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing"
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "date": "2026-12-10",
+          "url": "https://openai.com/index/honoring-human-rights-defenders"
+        },
+        {
+          "title": "Additional privacy information for Australian users",
+          "date": "2026-12-10",
+          "url": "https://openai.com/policies/au-privacy-information"
+        },
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "date": "2026-12-10",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        },
         {
           "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "date": "2026-12-09",
@@ -179,33 +199,13 @@
           "title": "Expanding AI access for California’s public servants",
           "date": "2026-12-04",
           "url": "https://openai.com/index/expanding-ai-access-california-government"
-        },
-        {
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "date": "2026-12-04",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-        },
-        {
-          "title": "How we measure alignment",
-          "date": "2026-12-03",
-          "url": "https://openai.com/index/how-we-measure-alignment"
-        },
-        {
-          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "date": "2026-12-03",
-          "url": "https://openai.com/business/customer-stories/intuit"
-        },
-        {
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "date": "2026-12-03",
-          "url": "https://openai.com/business/customer-stories/pillsbury"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-10T06:55:45Z",
+      "checkedAt": "2026-12-11T00:17:56Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-10",
