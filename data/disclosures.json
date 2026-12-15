@@ -4,8 +4,13 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-14T05:43:03Z",
+      "checkedAt": "2026-12-15T02:00:25Z",
       "articles": [
+        {
+          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "date": "2026-12-14",
+          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+        },
         {
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
           "date": "2026-12-08",
@@ -60,19 +65,29 @@
           "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
           "date": "2026-12-01",
           "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
-        },
-        {
-          "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-          "date": "2026-12-01",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
         }
       ]
     },
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-14T05:43:03Z",
+      "checkedAt": "2026-12-15T02:00:25Z",
       "articles": [
+        {
+          "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+          "date": "2026-12-14",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+        },
+        {
+          "title": "10 things to try with Siri AI",
+          "date": "2026-12-14",
+          "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
+        },
+        {
+          "title": "The redesigned Apple Health app is now available",
+          "date": "2026-12-14",
+          "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/"
+        },
         {
           "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
           "date": "2026-12-08",
@@ -117,29 +132,49 @@
           "title": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
           "date": "2026-11-17",
           "url": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/"
-        },
-        {
-          "title": "Apple Podcasts names Baby, this is Keke Palmer the 2026 Show of the Year",
-          "date": "2026-11-17",
-          "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/"
-        },
-        {
-          "title": "Apple launches research study to explore the use of AI for health",
-          "date": "2026-11-16",
-          "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/"
-        },
-        {
-          "title": "Apple HomeView available today",
-          "date": "2026-11-13",
-          "url": "https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/"
         }
       ]
     },
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-14T05:43:03Z",
+      "checkedAt": "2026-12-15T02:00:25Z",
       "articles": [
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "date": "2026-12-14",
+          "url": "https://openai.com/index/norad-tracks-santa-2026"
+        },
+        {
+          "title": "Meet Skydive",
+          "date": "2026-12-14",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "title": "Preserving human understanding in the age of superintelligence",
+          "date": "2026-12-14",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        },
+        {
+          "title": "Is insurance the answer?",
+          "date": "2026-12-14",
+          "url": "https://openai.com/index/is-insurance-the-answer"
+        },
+        {
+          "title": "How teams across MIXI build software with Codex",
+          "date": "2026-12-14",
+          "url": "https://openai.com/business/customer-stories/mixi-codex"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "date": "2026-12-14",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+        },
+        {
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "date": "2026-12-14",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        },
         {
           "title": "Introducing GPT‑6.3 Astra",
           "date": "2026-12-11",
@@ -164,48 +199,13 @@
           "title": "Additional privacy information for Australian users",
           "date": "2026-12-10",
           "url": "https://openai.com/policies/au-privacy-information"
-        },
-        {
-          "title": "Reconstructing molecular structures with AI",
-          "date": "2026-12-10",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "date": "2026-12-09",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-        },
-        {
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "date": "2026-12-09",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-        },
-        {
-          "title": "How much water and electricity does AI use?",
-          "date": "2026-12-09",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-        },
-        {
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "date": "2026-12-08",
-          "url": "https://openai.com/index/vulnerability-response-with-ai"
-        },
-        {
-          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "date": "2026-12-08",
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-        },
-        {
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "date": "2026-12-08",
-          "url": "https://openai.com/index/millennium-expands-openai-access"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-14T05:43:05Z",
+      "checkedAt": "2026-12-15T02:00:27Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
