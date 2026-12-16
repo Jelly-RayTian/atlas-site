@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-16T09:51:57Z",
+      "checkedAt": "2026-12-16T19:56:44Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,8 +71,18 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-16T09:51:57Z",
+      "checkedAt": "2026-12-16T19:56:44Z",
       "articles": [
+        {
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "date": "2026-12-16",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "title": "Apple Home Collection available starting today",
+          "date": "2026-12-16",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/"
+        },
         {
           "title": "Apple Music introduces Selfie Sing",
           "date": "2026-12-15",
@@ -122,33 +132,33 @@
           "title": "Apple partnerships expand access to news content in Siri AI responses",
           "date": "2026-11-30",
           "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
-        },
-        {
-          "title": "Apple unveils all-new (RED) collection of products",
-          "date": "2026-11-30",
-          "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/"
-        },
-        {
-          "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-          "date": "2026-11-19",
-          "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/"
         }
       ]
     },
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-16T09:51:57Z",
+      "checkedAt": "2026-12-16T19:56:44Z",
       "articles": [
         {
-          "title": "The judgement bubble",
-          "date": "2026-12-15",
-          "url": "https://openai.com/index/the-judgement-bubble"
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "date": "2026-12-16",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        },
+        {
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "date": "2026-12-16",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
         },
         {
           "title": "Dynamic Weird Machine Programming",
           "date": "2026-12-15",
           "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        },
+        {
+          "title": "The judgement bubble",
+          "date": "2026-12-15",
+          "url": "https://openai.com/index/the-judgement-bubble"
         },
         {
           "title": "AI use is accelerating. So is the gap between companies.",
@@ -186,26 +196,16 @@
           "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
         },
         {
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "date": "2026-12-14",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
-        },
-        {
           "title": "How teams across MIXI build software with Codex",
           "date": "2026-12-14",
           "url": "https://openai.com/business/customer-stories/mixi-codex"
-        },
-        {
-          "title": "Introducing GPT‑6.3 Astra",
-          "date": "2026-12-11",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-16T09:51:59Z",
+      "checkedAt": "2026-12-16T19:56:45Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
