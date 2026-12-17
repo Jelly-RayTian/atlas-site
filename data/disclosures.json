@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-17T15:51:30Z",
+      "checkedAt": "2026-12-17T20:37:31Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-17T15:51:30Z",
+      "checkedAt": "2026-12-17T20:37:32Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,8 +138,13 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-17T15:51:30Z",
+      "checkedAt": "2026-12-17T20:37:32Z",
       "articles": [
+        {
+          "title": "Global post-election report",
+          "date": "2026-12-17",
+          "url": "https://openai.com/index/global-post-election-report"
+        },
         {
           "title": "PerfectTed is making AI everyone’s advantage",
           "date": "2026-12-17",
@@ -194,18 +199,13 @@
           "title": "Is insurance the answer?",
           "date": "2026-12-14",
           "url": "https://openai.com/index/is-insurance-the-answer"
-        },
-        {
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "date": "2026-12-14",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-17T15:51:32Z",
+      "checkedAt": "2026-12-17T20:37:34Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
