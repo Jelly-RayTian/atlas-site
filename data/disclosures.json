@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-18T18:59:13Z",
+      "checkedAt": "2026-12-18T22:51:24Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-18T18:59:13Z",
+      "checkedAt": "2026-12-18T22:51:24Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,8 +138,13 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-18T18:59:13Z",
+      "checkedAt": "2026-12-18T22:51:24Z",
       "articles": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "date": "2026-12-18",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        },
         {
           "title": "How we built Intelligent UI in ChatGPT",
           "date": "2026-12-18",
@@ -149,6 +154,11 @@
           "title": "Introducing GPT-Live-1.2 with full-duplex video",
           "date": "2026-12-18",
           "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "date": "2026-12-18",
+          "url": "https://openai.com/index/faster-inference-with-etched"
         },
         {
           "title": "Market beyond your means",
@@ -176,36 +186,26 @@
           "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
         },
         {
-          "title": "The judgement bubble",
-          "date": "2026-12-15",
-          "url": "https://openai.com/index/the-judgement-bubble"
-        },
-        {
           "title": "Dynamic Weird Machine Programming",
           "date": "2026-12-15",
           "url": "https://openai.com/index/dynamic-weird-machine-programming"
         },
         {
+          "title": "The judgement bubble",
+          "date": "2026-12-15",
+          "url": "https://openai.com/index/the-judgement-bubble"
+        },
+        {
           "title": "AI use is accelerating. So is the gap between companies.",
           "date": "2026-12-15",
           "url": "https://openai.com/index/enterprise-ai-in-2027"
-        },
-        {
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "date": "2026-12-15",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-        },
-        {
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "date": "2026-12-14",
-          "url": "https://openai.com/index/norad-tracks-santa-2026"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-18T18:59:14Z",
+      "checkedAt": "2026-12-18T22:51:25Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
