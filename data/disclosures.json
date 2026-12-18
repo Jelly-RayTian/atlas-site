@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-18T13:58:10Z",
+      "checkedAt": "2026-12-18T18:59:13Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-18T13:58:10Z",
+      "checkedAt": "2026-12-18T18:59:13Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,8 +138,23 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-18T13:58:10Z",
+      "checkedAt": "2026-12-18T18:59:13Z",
       "articles": [
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "date": "2026-12-18",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "date": "2026-12-18",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "title": "Market beyond your means",
+          "date": "2026-12-18",
+          "url": "https://openai.com/index/market-beyond-your-means"
+        },
         {
           "title": "Global post-election report",
           "date": "2026-12-17",
@@ -184,28 +199,13 @@
           "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
           "date": "2026-12-14",
           "url": "https://openai.com/index/norad-tracks-santa-2026"
-        },
-        {
-          "title": "Meet Skydive",
-          "date": "2026-12-14",
-          "url": "https://openai.com/index/meet-skydive"
-        },
-        {
-          "title": "Preserving human understanding in the age of superintelligence",
-          "date": "2026-12-14",
-          "url": "https://openai.com/index/preserving-human-understanding"
-        },
-        {
-          "title": "Is insurance the answer?",
-          "date": "2026-12-14",
-          "url": "https://openai.com/index/is-insurance-the-answer"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-18T13:58:12Z",
+      "checkedAt": "2026-12-18T18:59:14Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
