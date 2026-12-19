@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-18T22:51:24Z",
+      "checkedAt": "2026-12-19T02:16:22Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-18T22:51:24Z",
+      "checkedAt": "2026-12-19T02:16:22Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,7 +138,7 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-18T22:51:24Z",
+      "checkedAt": "2026-12-19T02:16:22Z",
       "articles": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -156,14 +156,24 @@
           "url": "https://openai.com/index/introducing-gpt-live-1-2"
         },
         {
-          "title": "From better models to faster inference with Etched",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "date": "2026-12-18",
-          "url": "https://openai.com/index/faster-inference-with-etched"
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+        },
+        {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "date": "2026-12-18",
+          "url": "https://openai.com/business/customer-stories/qodo"
         },
         {
           "title": "Market beyond your means",
           "date": "2026-12-18",
           "url": "https://openai.com/index/market-beyond-your-means"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "date": "2026-12-18",
+          "url": "https://openai.com/index/faster-inference-with-etched"
         },
         {
           "title": "Global post-election report",
@@ -189,23 +199,13 @@
           "title": "Dynamic Weird Machine Programming",
           "date": "2026-12-15",
           "url": "https://openai.com/index/dynamic-weird-machine-programming"
-        },
-        {
-          "title": "The judgement bubble",
-          "date": "2026-12-15",
-          "url": "https://openai.com/index/the-judgement-bubble"
-        },
-        {
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "date": "2026-12-15",
-          "url": "https://openai.com/index/enterprise-ai-in-2027"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-18T22:51:25Z",
+      "checkedAt": "2026-12-19T02:16:24Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
