@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-21T09:11:36Z",
+      "checkedAt": "2026-12-21T19:07:43Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-21T09:11:36Z",
+      "checkedAt": "2026-12-21T19:07:43Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,8 +138,23 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-21T09:11:36Z",
+      "checkedAt": "2026-12-21T19:07:43Z",
       "articles": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "date": "2026-12-21",
+          "url": "https://openai.com/index/voyager"
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "date": "2026-12-21",
+          "url": "https://openai.com/index/gpt-ada-physics"
+        },
+        {
+          "title": "The next generation of game development",
+          "date": "2026-12-21",
+          "url": "https://openai.com/index/next-generation-game-development"
+        },
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "date": "2026-12-18",
@@ -156,6 +171,11 @@
           "url": "https://openai.com/index/introducing-gpt-live-1-2"
         },
         {
+          "title": "Market beyond your means",
+          "date": "2026-12-18",
+          "url": "https://openai.com/index/market-beyond-your-means"
+        },
+        {
           "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "date": "2026-12-18",
           "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
@@ -164,11 +184,6 @@
           "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
           "date": "2026-12-18",
           "url": "https://openai.com/business/customer-stories/qodo"
-        },
-        {
-          "title": "Market beyond your means",
-          "date": "2026-12-18",
-          "url": "https://openai.com/index/market-beyond-your-means"
         },
         {
           "title": "From better models to faster inference with Etched",
@@ -184,28 +199,13 @@
           "title": "PerfectTed is making AI everyone’s advantage",
           "date": "2026-12-17",
           "url": "https://openai.com/business/customer-stories/perfectted"
-        },
-        {
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "date": "2026-12-16",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-        },
-        {
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "date": "2026-12-16",
-          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-        },
-        {
-          "title": "Dynamic Weird Machine Programming",
-          "date": "2026-12-15",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-21T09:11:37Z",
+      "checkedAt": "2026-12-21T19:07:45Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
