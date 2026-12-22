@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-21T19:07:43Z",
+      "checkedAt": "2026-12-22T01:32:45Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-21T19:07:43Z",
+      "checkedAt": "2026-12-22T01:32:45Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,7 +138,7 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-21T19:07:43Z",
+      "checkedAt": "2026-12-22T01:32:45Z",
       "articles": [
         {
           "title": "Introducing OpenAI Voyager",
@@ -154,6 +154,16 @@
           "title": "The next generation of game development",
           "date": "2026-12-21",
           "url": "https://openai.com/index/next-generation-game-development"
+        },
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "date": "2026-12-21",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        },
+        {
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "date": "2026-12-21",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
         },
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -176,9 +186,9 @@
           "url": "https://openai.com/index/market-beyond-your-means"
         },
         {
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "title": "From better models to faster inference with Etched",
           "date": "2026-12-18",
-          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+          "url": "https://openai.com/index/faster-inference-with-etched"
         },
         {
           "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -186,26 +196,16 @@
           "url": "https://openai.com/business/customer-stories/qodo"
         },
         {
-          "title": "From better models to faster inference with Etched",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
           "date": "2026-12-18",
-          "url": "https://openai.com/index/faster-inference-with-etched"
-        },
-        {
-          "title": "Global post-election report",
-          "date": "2026-12-17",
-          "url": "https://openai.com/index/global-post-election-report"
-        },
-        {
-          "title": "PerfectTed is making AI everyone’s advantage",
-          "date": "2026-12-17",
-          "url": "https://openai.com/business/customer-stories/perfectted"
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-21T19:07:45Z",
+      "checkedAt": "2026-12-22T01:32:47Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
