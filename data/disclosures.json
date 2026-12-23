@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-23T10:18:08Z",
+      "checkedAt": "2026-12-23T17:55:55Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-23T10:18:08Z",
+      "checkedAt": "2026-12-23T17:55:55Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,8 +138,13 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-23T10:18:08Z",
+      "checkedAt": "2026-12-23T17:55:55Z",
       "articles": [
+        {
+          "title": "Animating worlds",
+          "date": "2026-12-23",
+          "url": "https://openai.com/index/animating-worlds"
+        },
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "date": "2026-12-22",
@@ -171,14 +176,14 @@
           "url": "https://openai.com/index/next-generation-game-development"
         },
         {
-          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "date": "2026-12-21",
-          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-        },
-        {
           "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
           "date": "2026-12-21",
           "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        },
+        {
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "date": "2026-12-21",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
         },
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -194,18 +199,13 @@
           "title": "Introducing GPT-Live-1.2 with full-duplex video",
           "date": "2026-12-18",
           "url": "https://openai.com/index/introducing-gpt-live-1-2"
-        },
-        {
-          "title": "From better models to faster inference with Etched",
-          "date": "2026-12-18",
-          "url": "https://openai.com/index/faster-inference-with-etched"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-23T10:18:09Z",
+      "checkedAt": "2026-12-23T17:55:58Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
