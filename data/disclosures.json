@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2026-12-23T23:08:17Z",
+      "checkedAt": "2026-12-24T03:24:01Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2026-12-23T23:08:18Z",
+      "checkedAt": "2026-12-24T03:24:01Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,12 +138,17 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2026-12-23T23:08:18Z",
+      "checkedAt": "2026-12-24T03:24:01Z",
       "articles": [
         {
           "title": "Animating worlds",
           "date": "2026-12-23",
           "url": "https://openai.com/index/animating-worlds"
+        },
+        {
+          "title": "A Sonnet for Another Machine",
+          "date": "2026-12-23",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         },
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -176,14 +181,14 @@
           "url": "https://openai.com/index/next-generation-game-development"
         },
         {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "date": "2026-12-21",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-        },
-        {
           "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
           "date": "2026-12-21",
           "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+        },
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "date": "2026-12-21",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
         },
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -194,18 +199,13 @@
           "title": "How we built Intelligent UI in ChatGPT",
           "date": "2026-12-18",
           "url": "https://openai.com/index/how-we-built-intelligent-ui"
-        },
-        {
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "date": "2026-12-18",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2"
         }
       ]
     },
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2026-12-23T23:08:19Z",
+      "checkedAt": "2026-12-24T03:24:03Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
