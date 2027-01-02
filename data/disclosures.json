@@ -4,7 +4,7 @@
     {
       "entityId": "nvidia",
       "publisher": "NVIDIA",
-      "checkedAt": "2027-01-01T19:57:13Z",
+      "checkedAt": "2027-01-02T01:14:23Z",
       "articles": [
         {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -71,7 +71,7 @@
     {
       "entityId": "apple",
       "publisher": "Apple",
-      "checkedAt": "2027-01-01T19:57:13Z",
+      "checkedAt": "2027-01-02T01:14:23Z",
       "articles": [
         {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -138,7 +138,7 @@
     {
       "entityId": "openai",
       "publisher": "OpenAI",
-      "checkedAt": "2027-01-01T19:57:13Z",
+      "checkedAt": "2027-01-02T01:14:24Z",
       "articles": [
         {
           "title": "Animating worlds",
@@ -205,7 +205,7 @@
     {
       "entityId": "tsmc",
       "publisher": "Taiwan Stock Exchange",
-      "checkedAt": "2027-01-01T19:57:15Z",
+      "checkedAt": "2027-01-02T01:14:26Z",
       "articles": [],
       "monthlyRevenue": {
         "period": "2026-11",
